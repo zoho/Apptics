@@ -18,7 +18,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		w7Ovsgv5xArjJk1foYetiIfGsAs=
+		8pzDz4xfbblMySET//qT3DqqCAU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -30,11 +30,11 @@
 		</data>
 		<key>Version.debug.xcconfig</key>
 		<data>
-		40S+9TTizcVDduOjQLvl1TbHwvo=
+		iqdBhgzYC4XoDpt+dDYZf/Qh8yc=
 		</data>
 		<key>Version.release.xcconfig</key>
 		<data>
-		40S+9TTizcVDduOjQLvl1TbHwvo=
+		iqdBhgzYC4XoDpt+dDYZf/Qh8yc=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -78,14 +78,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			iy4Hyi7E4jNr7u0w2wOrje/0fz/g1m0i60GMyj8EWqU=
+			CIlZFxguKxbXtpf79gat54mA3k81PiG2G1RHLpnspzs=
 			</data>
 		</dict>
 		<key>Version.release.xcconfig</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			iy4Hyi7E4jNr7u0w2wOrje/0fz/g1m0i60GMyj8EWqU=
+			CIlZFxguKxbXtpf79gat54mA3k81PiG2G1RHLpnspzs=
 			</data>
 		</dict>
 	</dict>

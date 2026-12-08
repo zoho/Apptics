@@ -62,6 +62,8 @@ typedef void (^bgConsoleLogsRequestSuccessBlock)(void);
 
 + (ZAGlobalQueue*) sharedQueue;
 + (NSNumber*) sessionStartTime;
++ (NSNumber*) sessionStatus;
+- (void) refreshCrashSessionStatus;
 + (NSString*) currentScreenName;
 
 - (void)setTimestamp:(NSNumber *)timestamp forScreenName:(NSString *)screenName;
@@ -83,6 +85,10 @@ typedef void (^bgConsoleLogsRequestSuccessBlock)(void);
 - (void) purgeHistoricConsoleLogsData;
 
 - (void) flushHistoricEngagementsDataToServer;
+/// Queue a flush when the request queue can take it (foreground, queue enabled). NO means the caller sends directly.
+- (BOOL) enqueueEngagementFlushIfPossible;
+- (BOOL) enqueueNonFatalFlushIfPossible;
+- (BOOL) enqueueConsoleLogFlushIfPossible;
 - (void) flushHistoricDataToServerisBG : (BOOL) isBg completionBlock:(bgEngagementRequestSuccessBlock)success;
 
 - (void) flushHistoricNonFatalsDataToServer;
@@ -101,9 +107,18 @@ typedef void (^bgConsoleLogsRequestSuccessBlock)(void);
 - (void) trackViewExit:(NSString*) screenName;
 - (void) startWithTime:(NSNumber*) startTime;
 - (void) endWithTime:(NSNumber*)endTime;
+/// A crash was saved for the session that started at startTime; a crash makes its session valid at any length,
+/// so a session of a killed process is sent even when it was shorter than minSessionDuration.
++ (void) noteCrashForSession:(NSNumber*)startTime;
 - (void) saveData;
 - (void) saveDataFromTempQueue;
 - (void) saveSessionData:(ZASession*) session completionHandler:(void (^)(bool status))completionBlock;
+/// Saves `session` for upload under `appVersion` (CFBundleShortVersionString) instead of the running
+/// app's version, e.g. a session registered for a crash from an earlier app version.
+- (void) saveSessionData:(ZASession*) session appVersion:(NSString * _Nullable) appVersion completionHandler:(void (^)(bool status))completionBlock;
+/// Registers an earlier app version (CFBundleShortVersionString, with its CFBundleVersion when known) through the
+/// request queue so its crashes and sessions upload under it. No-op for the running or an already registered version.
++ (void) registerAppVersionIfNeeded:(NSString *) appVersion build:(NSString * _Nullable) build;
 - (void) saveNonFatalData:(ZASession*) session completionHandler:(void (^)(bool status))completionBlock;
 //- (void) saveBgSessionData:(NSNumber*) sessionId;
 @end

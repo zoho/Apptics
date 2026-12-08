@@ -13,7 +13,6 @@ NS_ASSUME_NONNULL_BEGIN
 
 @property (nonatomic, readonly) NSString *service;
 @property (nonatomic, readonly) NSString *accessGroup;
-@property (nonatomic, readonly) NSMutableDictionary *itemsToUpdate;
 
 + (void)setString:(NSString *)string forKey:(NSString *)key;
 + (NSString * __nullable)stringForKey:(NSString *)key;

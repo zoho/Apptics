@@ -18,6 +18,7 @@ FOUNDATION_EXPORT const unsigned char AppticsCrashKitVersionString[];
 
 #import "ZACrash.h"
 #import "ZACrashReportUploadOperation.h"
+#import "KMPCrashReporter.h"
 
 NS_ASSUME_NONNULL_BEGIN
 

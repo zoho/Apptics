@@ -73,15 +73,15 @@ typedef NS_ENUM(NSInteger, APFlushInterval) {
 @property (nonatomic) bool enableRateUs API_UNAVAILABLE(macos, watchos);
 @property (nonatomic) bool sendDataOnMobileNetworkByDefault;
 
-/// When YES, AppticsHeatmap captures / stores screen snapshots for heatmaps.
-/// Default NO (V1 ships gesture telemetry only). Set YES to re-enable screenshots.
-@property (nonatomic) bool enableHeatmapScreenshotCapture API_UNAVAILABLE(macos, tvos, watchos);
-
 //@property (nonatomic) bool completeOffByDefault;
 @property (nonatomic) bool trackOnByDefault;
 @property (nonatomic) bool enableAutomaticSessionTracking;
 @property (nonatomic) bool enableAutomaticScreenTracking;
 @property (nonatomic) bool enableAutomaticCrashTracking;
+/// Report crashes of the app's extensions (widgets, notification service extensions, …) captured
+/// through AppticsMXCrashKit. Needs an app group shared by the app and its extensions
+/// (AP_APP_GROUP_IDENTIFIER) so the app can attribute them. Default: false (extension crashes are dropped).
+@property (nonatomic) bool reportExtensionCrashes;
 @property (nonatomic) bool trackAllScreens;
 @property (nonatomic) bool resetOnDCSwitch;
 @property (nonatomic) bool turnOnDebugView;

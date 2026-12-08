@@ -51,13 +51,20 @@ NS_ASSUME_NONNULL_BEGIN
 // rows.
 + (NSArray<NSString *> *)allKnownDCs;
 + (void)closeAllConnections;
+/// Waits until the database work already queued on every instance has finished, optionally closing each connection
+/// (new writes are then parked until the database is reopened when the app becomes active). `completion` runs on
+/// the main queue exactly once: when the work is done, or after `timeout` seconds, whichever comes first. Call it
+/// before ending a background task or letting the app suspend, so no transaction (and file lock) is left open.
++ (void)quiesceAllConnectionsClosing:(BOOL)close
+                             timeout:(NSTimeInterval)timeout
+                          completion:(void (^ _Nullable)(void))completion;
 // Synchronous barrier on a specific DC's serial queue. Used before flipping
 // activeDC on logout / setCurrentUserWithDC so every pending write lands on
 // disk before the switch.
 + (void)drainWritesForDC:(NSString *)dc;
 
 // Moves user-collected rows (engagement / non-fatal / console-log / crashes /
-// session-info / API-tracking / temp queues / feedback) from the default-DC
+// session-info / API-tracking / temp queues (including TEMPHEATMAP) / feedback) from the default-DC
 // SQLite slot (apptics.sqlite) into the target DC's slot (apptics-<DC>.sqlite).
 // Intended for the FIRST setCurrentUserWithDC call on a fresh install where
 // preferUserDCForEngagements is YES and the user's chosen DC differs from
@@ -93,26 +100,48 @@ NS_ASSUME_NONNULL_BEGIN
 - (NSMutableSet*)getAllExpectedTables;
 - (void)clearTables : (NSArray*) tableList;
     
-- (void)archiveEngagements:(id)queue sessionId : (NSNumber*) sessionId mamId:(NSString * _Nullable)mam anonId : (NSString*) anonid;
+- (void)archiveEngagements:(id)queue sessionId : (NSNumber*) sessionId mamId:(NSString * _Nullable)mam anonId : (NSString*) anonid status:(NSNumber *)status;
+/// Whether addversion was saved for `version` (APPREGVERSIONDETAILS has its appversionid). Completion on the main queue.
+- (void)isAppVersionRegistered:(NSString *)version completion:(void (^)(BOOL registered))completion;
+/// Gives `toVersion` the device ids saved for `fromVersion`.
+- (void)copyDeviceDetailsFromVersion:(NSString *)fromVersion toVersion:(NSString *)toVersion;
+/// Moves crash and engagement rows of `fromVersion` to `toVersion`, so they upload under it.
+- (void)moveRowsOfAppVersion:(NSString *)fromVersion toVersion:(NSString *)toVersion;
+/// Same as above, but the batch is uploaded under `appVersion` (CFBundleShortVersionString) instead of
+/// the running app's version; nil or empty uses the running app's version.
+- (void)archiveEngagements:(id)queue sessionId : (NSNumber*) sessionId mamId:(NSString * _Nullable)mam anonId : (NSString*) anonid status:(NSNumber *)status appVersion:(NSString * _Nullable)appVersion;
 - (void)getAllHistoricEngagementDataToBeSyncedWithCompletion:(void (^)(NSMutableArray *results))completion;
 - (void)getListOfHistoricEngagementDataToBeSyncedWithCompletion:(void (^)(NSMutableArray *results, NSDictionary* meta))completion;
 - (void)deleteRowFromEngagementInfoTableWithSessionIDs:(NSArray<NSNumber *> *)sessionIDs;
 - (void)updateIssyncingStatus: (bool) status forSessionIDs:(NSArray<NSNumber *> *)sessionIDs;
 - (void)getEngagementDataForSessionID:(NSNumber*) sessionId completionHandler:(void (^)(NSDictionary * engagementdata))completion;
 
-- (void)archiveNonfatal:(id)queue sessionId : (NSNumber*) sessionId mamId:(NSString * _Nullable)mam anonId : (NSString*) anonid;
+- (void)archiveNonfatal:(id)queue sessionId : (NSNumber*) sessionId mamId:(NSString * _Nullable)mam anonId : (NSString*) anonid status:(NSNumber *)status;
 - (void)getAllHistoricNonfatalDataToBeSyncedWithCompletion:(void (^)(NSMutableArray *results))completion;
 - (void)getListOfHistoricNonfatalDataToBeSyncedWithCompletion:(void (^)(NSMutableArray *results, NSDictionary* meta))completion;
 - (void)deleteRowFromNonfatalInfoTableWithSessionIDs:(NSArray<NSNumber *> *)sessionIDs;
 - (void)updateNonfatalIssyncingStatus: (bool) status forSessionIDs:(NSArray<NSNumber *> *)sessionIDs;
 - (void)getNonfatalDataForSessionID:(NSNumber*) sessionId completionHandler:(void (^)(NSDictionary * nonfataldata))completion;
 
-- (void)archiveConsoleLog:(id)queue sessionId : (NSNumber*) sessionId mamId:(NSString * _Nullable)mam anonId : (NSString*) anonid;
+- (void)archiveConsoleLog:(id)queue sessionId : (NSNumber*) sessionId mamId:(NSString * _Nullable)mam anonId : (NSString*) anonid status:(NSNumber *)status;
 - (void)getAllHistoricConsoleLogDataToBeSyncedWithCompletion:(void (^)(NSMutableArray *results))completion;
 - (void)getListOfHistoricConsoleLogDataToBeSyncedWithCompletion:(void (^)(NSMutableArray *results, NSDictionary* meta))completion;
 - (void)deleteRowFromConsoleLogInfoTableWithSessionIDs:(NSArray<NSNumber *> *)sessionIDs;
 - (void)updateConsoleLogIssyncingStatus: (bool) status forSessionIDs:(NSArray<NSNumber *> *)sessionIDs;
 
+/// The server answered these rows' upload with an error: count it and back them off (they're kept; only the 7-day
+/// purge removes rows that never get through). Rows that are backing off are not selected for upload.
+- (void)recordFailedEngagementUploadForSessionIDs:(NSArray<NSNumber *> *)sessionIDs;
+- (void)recordFailedNonfatalUploadForSessionIDs:(NSArray<NSNumber *> *)sessionIDs;
+- (void)recordFailedConsoleLogUploadForSessionIDs:(NSArray<NSNumber *> *)sessionIDs;
+- (void)recordFailedHeatmapUploadForSessionID:(NSNumber *)sessionID;
+/// Clears "upload in flight" marks left by an app that was killed mid-upload. Called when the instance is created.
+- (void)resetStaleSyncingFlags;
+/// The current session's temp rows were marked as sent when read for a live upload that then failed: unmark them
+/// so the next live upload, or the session archive, includes them again.
+- (void)resetTempEngagementSyncingForSessionID:(NSNumber * _Nullable)sessionID;
+- (void)resetTempNonFatalSyncingForSessionID:(NSNumber * _Nullable)sessionID;
+- (void)resetTempConsoleLogSyncingForSessionID:(NSNumber * _Nullable)sessionID;
 /// Delete info and data rows older than maxtime, or owned by a user not in userIDs, entirely in SQL
 /// on the DB queue. Used by the foreground purge so no rows are loaded or filtered on the main thread.
 - (void)purgeHistoricEngagementDataUpToTime:(NSNumber *)maxtime keepingUserIDs:(NSArray *)userIDs;
@@ -169,22 +198,26 @@ NS_ASSUME_NONNULL_BEGIN
 
 - (void)insertTempEngagementWithSessionID:(NSNumber *)sessionID
                                   data:(NSData *)data
-                                  type:(NSString *)type;
--(void) getTempEngagementDataToBeSavedForSessionID : (NSNumber*) sessionID shouldDiscard : (bool) shouldDiscard completionHandler:(void (^)(NSMutableDictionary * sessionData))completion;
+                                  type:(NSString *)type
+                                status:(NSNumber *)status;
+-(void) getTempEngagementDataToBeSavedForSessionID : (NSNumber*) sessionID shouldDiscard : (bool) shouldDiscard completionHandler:(void (^)(NSMutableDictionary * sessionData, NSNumber * batchStatus))completion;
 - (void)getAllSessionStartTimesFromTempEngagements:(void (^)(NSMutableArray<NSNumber *> * sessions))completion;
 
 - (void)insertTempNonFatalDataWithSessionID:(NSNumber *)sessionID
-                                       data:(NSData *)data;
--(void) getTempNonFatalDataToBeSavedForSessionID : (NSNumber*) sessionID shouldDiscard : (bool) shouldDiscard completionHandler:(void (^)(NSMutableArray * nonfatals))completion;
+                                       data:(NSData *)data
+                                     status:(NSNumber *)status;
+-(void) getTempNonFatalDataToBeSavedForSessionID : (NSNumber*) sessionID shouldDiscard : (bool) shouldDiscard completionHandler:(void (^)(NSMutableArray * nonfatals, NSNumber * batchStatus))completion;
 - (void)getAllSessionStartTimesFromTempNonfatals:(void (^)(NSMutableArray<NSNumber *> * sessions))completion;
 
 - (void)insertTempConsoleLogDataWithSessionID:(NSNumber *)sessionID
-                                       data:(NSData *)data;
--(void) getTempConsoleLogDataToBeSavedForSessionID : (NSNumber*) sessionID shouldDiscard : (bool) shouldDiscard completionHandler:(void (^)(NSMutableArray * consoleLogs))completion;
+                                       data:(NSData *)data
+                                     status:(NSNumber *)status;
+-(void) getTempConsoleLogDataToBeSavedForSessionID : (NSNumber*) sessionID shouldDiscard : (bool) shouldDiscard completionHandler:(void (^)(NSMutableArray * consoleLogs, NSNumber * batchStatus))completion;
 - (void)getAllSessionStartTimesFromTempConsoleLogs:(void (^)(NSMutableArray<NSNumber *> * sessions))completion;
 
 - (void)insertTempHeatmapDataWithSessionID:(NSNumber *)sessionID
-                                      data:(NSData *)data;
+                                      data:(NSData *)data
+                                    status:(NSNumber *)status;
 - (void)getTempHeatmapDataForSessionID:(NSNumber *)sessionID
                          markAsSyncing:(BOOL)markAsSyncing
                      completionHandler:(void (^)(NSMutableArray *heatmaps))completion;

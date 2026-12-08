@@ -32,9 +32,15 @@ extern NSString *kZAEngagementDataUploadFailureNotificationBg;
 @property (nonatomic, strong) NSArray * sessionInfos;
 @property (nonatomic, strong) NSDictionary *engagementData;
 @property (nonatomic, strong) NSString *urlString;
+/// Batch key for the throttle hints (APAttemptHints): attempt, firstattempttime and lst are added to urlString when sent.
+@property (nonatomic, copy, nullable) NSString *attemptHintsKey;
 @property (nonatomic, strong) NSString *apiToken;
 @property (nonatomic, strong) NSString *sessionToken;
 @property (nonatomic, weak) APAAAUtil *aaaUtil;
+/// Called once per foreground upload attempt with what came back.
+@property (nonatomic, copy, nullable) void (^resultHandler)(NSURLResponse * _Nullable response, NSDictionary * _Nullable json, NSError * _Nullable error);
+/// Called when the rows are kept for another attempt (for the current session: give its temp rows back).
+@property (nonatomic, copy, nullable) void (^retryHandler)(void);
 @property (nonatomic, strong) NSURLSession *session;
 
 #if !TARGET_OS_OSX && !TARGET_OS_WATCH

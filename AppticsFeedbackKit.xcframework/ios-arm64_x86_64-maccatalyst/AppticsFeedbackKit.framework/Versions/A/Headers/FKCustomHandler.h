@@ -25,11 +25,18 @@ NS_ASSUME_NONNULL_BEGIN
 -(void) sendFeedbackBegan;
 -(void) sendFeedbackEndWithSuccess;
 -(void) sendFeedbackEndWithFailure;
+/// Called in addition to -sendFeedbackEndWithFailure when sending fails, with what the user tried to send so the app
+/// can keep it, retry or send it through its own channel. Keys: @"feedback" (NSString), @"screenName", @"email",
+/// @"tag", @"subject" (NSString, when set), @"feedbackType" (NSNumber, ZBFeedbackType), @"attachLog",
+/// @"attachDiagnosticInfo" (NSNumber BOOL) and @"images" (NSArray of the images passed in).
+-(void) sendFeedbackEndWithFailureForFeedback:(NSDictionary *)feedbackInfo;
 -(NSString*) setFeedbackTag;
 
 -(void) sendReportBegan;
 -(void) sendReportEndWithSuccess;
 -(void) sendReportEndWithFailure;
+/// Same as -sendFeedbackEndWithFailureForFeedback: for the report-bug flow.
+-(void) sendReportEndWithFailureForFeedback:(NSDictionary *)feedbackInfo;
 -(void) sendFeedbackEndWithReportBugActive;
 
 @end
@@ -45,6 +52,7 @@ NS_ASSUME_NONNULL_BEGIN
 +(void) sendFeedbackBegan;
 +(void) sendFeedbackEndWithSuccess;
 +(void) sendFeedbackEndWithFailure;
++(void) sendFeedbackEndWithFailureForFeedback:(NSDictionary *)feedbackInfo;
 +(void) sendFeedbackEndWithReportBugActive;
 
 +(NSString* _Nullable) setFeedbackTag;
@@ -52,6 +60,7 @@ NS_ASSUME_NONNULL_BEGIN
 +(void) sendReportBegan;
 +(void) sendReportEndWithSuccess;
 +(void) sendReportEndWithFailure;
++(void) sendReportEndWithFailureForFeedback:(NSDictionary *)feedbackInfo;
 @end
 
 NS_ASSUME_NONNULL_END

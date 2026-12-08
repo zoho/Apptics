@@ -25,7 +25,10 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic) BOOL applicationIsInForeground;
 
 - (BOOL)saveStateToFile;
-+ (APAppState *)loadStateFromFile;
++ (nullable APAppState *)loadStateFromFile;
+/// Per-launch copies (see APCrashReporter): same format, different file.
+- (BOOL)saveStateToPath:(NSString *)filePath;
++ (nullable APAppState *)loadStateFromPath:(NSString *)filePath;
 - (NSDictionary*)jsonify;
 
 @end

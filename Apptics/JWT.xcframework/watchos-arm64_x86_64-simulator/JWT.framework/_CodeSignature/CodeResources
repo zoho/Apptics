@@ -10,27 +10,27 @@
 		</data>
 		<key>Headers/JWTAlgorithm.h</key>
 		<data>
-		ZYVxN7EDIxInT6ie/U82XufJMNc=
+		DE8amoBp8nRD0XK5bEJkgXJ/1F4=
 		</data>
 		<key>Headers/JWTAlgorithmAsymmetricBase.h</key>
 		<data>
-		5tol+qnjbQEugBQXhM3tq8q55xE=
+		aqDrzSnTfhd4YE8KazuMSiCuLKA=
 		</data>
 		<key>Headers/JWTAlgorithmDataHolder+FluentStyle.h</key>
 		<data>
-		q+Pv2aMuS8ZbWNnMKmK2I8sClnM=
+		TL416OpefguM4s7Oi7rIZ63zhmY=
 		</data>
 		<key>Headers/JWTAlgorithmDataHolder.h</key>
 		<data>
-		sryT+mwB9ec+ro0/qh7Af8K27t4=
+		TAgjsfnjxzV2Jq1rl8noum1KwKY=
 		</data>
 		<key>Headers/JWTAlgorithmDataHolderChain.h</key>
 		<data>
-		8n1KGCBJqzqkdF2BxrJ+yU6Q6A0=
+		DVxL2sXa90Y67CcS3yGdbOie0ew=
 		</data>
 		<key>Headers/JWTAlgorithmESBase.h</key>
 		<data>
-		HEADkyZ2v3RW5WXXmpnO/YDFQOo=
+		YU3yJNh4CcXCo4GZbUxjPFXCtUI=
 		</data>
 		<key>Headers/JWTAlgorithmErrorDescription.h</key>
 		<data>
@@ -38,19 +38,19 @@
 		</data>
 		<key>Headers/JWTAlgorithmFactory.h</key>
 		<data>
-		BEeh7VhkEO7TBjN5bXjIFRCRK9s=
+		nsZOaizgjm0V2mfz9zCLihdNeYk=
 		</data>
 		<key>Headers/JWTAlgorithmHSBase.h</key>
 		<data>
-		gXtGV1boJTENkr15c3BcMN7p/3k=
+		JWuiFCmSdB+nohNJzfmEkEQjdIE=
 		</data>
 		<key>Headers/JWTAlgorithmNone.h</key>
 		<data>
-		miBV3uR9amrkJWEEJEkW+z8SeaE=
+		cM15sW7O7SvNNV/II0BbtYp/UCI=
 		</data>
 		<key>Headers/JWTAlgorithmRSBase.h</key>
 		<data>
-		bXdJKHZuB0E2z0GbsQQS2TWA97I=
+		AesoJ52Up9jF0mmy7t/atdOA31c=
 		</data>
 		<key>Headers/JWTBase64Coder.h</key>
 		<data>
@@ -58,7 +58,7 @@
 		</data>
 		<key>Headers/JWTBuilder+FluentStyle.h</key>
 		<data>
-		RdjBY79rXJLj4rpKh6aYWHa1dUc=
+		Wub3ngCLr6gZ4EB9z3VczYDI6Tk=
 		</data>
 		<key>Headers/JWTClaim.h</key>
 		<data>
@@ -70,27 +70,27 @@
 		</data>
 		<key>Headers/JWTClaimsSetSerializer.h</key>
 		<data>
-		yDJlGCrTVjAFb6mHzpbYF2tHjuA=
+		ViVyV66aAWYtGaEFHjhbArpGpps=
 		</data>
 		<key>Headers/JWTClaimsSetVerifier.h</key>
 		<data>
-		1NVpE7P5EAMD/JaGHbk3Tndea/I=
+		SBMxS68dcYzUcr/WcldqO3KUwsM=
 		</data>
 		<key>Headers/JWTCoding+ResultTypes.h</key>
 		<data>
-		ekZGsZqA39a/6YGK+2GnWx4Vn7M=
+		P+bMIE6AuXdsYQKyB00oBsaz6SI=
 		</data>
 		<key>Headers/JWTCoding+VersionOne.h</key>
 		<data>
-		bZjA0efoU0Yqvpm4Xssq4r3xJFU=
+		+3SF2X2hb0Lrxf5YIzApoh641FU=
 		</data>
 		<key>Headers/JWTCoding+VersionThree.h</key>
 		<data>
-		Kr/kwDxmzMHr1Ljl8+1CXX0k96A=
+		e5iwNF75fBRNZMImTKmXaEocZaM=
 		</data>
 		<key>Headers/JWTCoding+VersionTwo.h</key>
 		<data>
-		w+Y9huad1+dOh8WUKOWAEqcUDmA=
+		72ghUG5qVIO8N90vkpWIuAIRxGo=
 		</data>
 		<key>Headers/JWTCoding.h</key>
 		<data>
@@ -98,7 +98,7 @@
 		</data>
 		<key>Headers/JWTCodingBuilder+FluentStyle.h</key>
 		<data>
-		W7QqDXW6wl63tH5idoCV3zMCsLk=
+		qf4yhIoigYkVYnGCXVSU/bdRSsk=
 		</data>
 		<key>Headers/JWTCryptoKey.h</key>
 		<data>
@@ -106,7 +106,7 @@
 		</data>
 		<key>Headers/JWTCryptoKeyExtractor+FluentStyle.h</key>
 		<data>
-		Jm3M91wH3Mi4SgdWNhb2t7CvCcQ=
+		0YPCnYm70T6e4I2xaI1oMU8Wy1w=
 		</data>
 		<key>Headers/JWTCryptoKeyExtractor.h</key>
 		<data>
@@ -114,19 +114,19 @@
 		</data>
 		<key>Headers/JWTCryptoSecurity+ErrorHandling.h</key>
 		<data>
-		hnw7r4zxnoGjubbNKCU/94un1YM=
+		90SNz16f/NFzCjtZhexNIOWkou4=
 		</data>
 		<key>Headers/JWTCryptoSecurity+ExternalRepresentation.h</key>
 		<data>
-		GmekAE/Z3FemuV7VLJ9zpNcZ3ik=
+		/Hm6mncxbVK9Y4hpEl0gYHW2Jfk=
 		</data>
 		<key>Headers/JWTCryptoSecurity+Extraction.h</key>
 		<data>
-		AhE7M/txpl4MgHQh9dNRZCuVJsY=
+		n1d3AyNXpF4j9FGXZQLZjErsTNY=
 		</data>
 		<key>Headers/JWTCryptoSecurity.h</key>
 		<data>
-		lpcPYtMl58C4n143ND87MU7M6sI=
+		HB2wm/Lufeed1gjSajctNW0W4So=
 		</data>
 		<key>Headers/JWTDeprecations.h</key>
 		<data>
@@ -138,11 +138,11 @@
 		</data>
 		<key>Headers/JWTRSAlgorithm.h</key>
 		<data>
-		Zwt9uItufmICNkXaVHc1OG3n8WI=
+		tYBgRS0YqLxjw1aPylk+rXPF2SA=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		0r4T/9QJ9MPG+5fYqCTuP1Bn9H4=
+		PHX79jLERVwfXLCK0DIqPR+AthU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -166,42 +166,42 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			W0UCSrg5HRpukh0zMha1y2/M67cgegnHN/VEf2EI5Yw=
+			Lc0m7/l0PFeQJZ2MgFdAgU0Inp2qJlJ0WFfCPpk6Jts=
 			</data>
 		</dict>
 		<key>Headers/JWTAlgorithmAsymmetricBase.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			59br39uxAxoRGdsjMQd8GYKIhM9nUUAdv2gA/ymvCHk=
+			0naTelHfjQHPO7OIqaTaTxR8QkhhXhUdw8eSTAIWa5M=
 			</data>
 		</dict>
 		<key>Headers/JWTAlgorithmDataHolder+FluentStyle.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			CRniUWfgmk0FBMh4Xvp3AHOQmRuC0n1/S54uHhoe2eE=
+			AKgGP3Kma821WMLRmO569NfJyQJWKjAYUbuiZjAowRg=
 			</data>
 		</dict>
 		<key>Headers/JWTAlgorithmDataHolder.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			iHkt/cJPpDx45nxWLn+UtN+eMEGNzdTVzwtnw9oHkGg=
+			72WokSe16wvFpeKS26ZrQqFaJHcYBgO60LkM2Z8TZF0=
 			</data>
 		</dict>
 		<key>Headers/JWTAlgorithmDataHolderChain.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			bd/NiWcLhh4Nivgcbw3Axp2so67oTvKQz1Iu/e4ehq4=
+			w/lV5lGo8ZxJ1+9fSxdbHV7zGWoUbGKNeJOxRLpGqZ4=
 			</data>
 		</dict>
 		<key>Headers/JWTAlgorithmESBase.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0+oGxL2bOLICzPt9rMKS1uU6VQKi1Bk4PcqUEUccwig=
+			K1LM40gCH4f5p+O5c0qIrIbSBdYAZyOnJ3dpiVU2KAQ=
 			</data>
 		</dict>
 		<key>Headers/JWTAlgorithmErrorDescription.h</key>
@@ -215,28 +215,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UoyQvGRh6ZCAENe9lgOMTWi/Em1SePPyoRqkrDQ9lPc=
+			fgotdR5M7vnjnjYELKg0hgzwlvEeMrJnMWjl1A0k88M=
 			</data>
 		</dict>
 		<key>Headers/JWTAlgorithmHSBase.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6nAi8U2Sfcx6Dz/zT+eBRv8yOGKjiscuRGMCzY7H9nw=
+			3Hv8XQTIJACjvvqqIZ6UxXVlV7cjEAAw34KYDdAwu40=
 			</data>
 		</dict>
 		<key>Headers/JWTAlgorithmNone.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sPmm5mqtCTIySR+RcTZtmC1h+uKFQk5cVpRmWMlhge8=
+			z2vUMXW2lDA8s9KFvAIpG6bgQEWxtXoMZ8WumTVFFoU=
 			</data>
 		</dict>
 		<key>Headers/JWTAlgorithmRSBase.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wWcZYBlK1GT1KtB5UB3EqMi7yD/Afo3WWqS5ue6mS0M=
+			wcMV3aI+8FA+3kjP753Sneg+jYc7vhntBbHCkbcFMvY=
 			</data>
 		</dict>
 		<key>Headers/JWTBase64Coder.h</key>
@@ -250,7 +250,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			a7/ispbtnZf7rFxgRs2XFyL9IOx4zEeW7uwmri/zW4g=
+			J4QYee1F4EX3Vk1gQZRw5HGTCLo+b/NCXaMqz4kFn3Q=
 			</data>
 		</dict>
 		<key>Headers/JWTClaim.h</key>
@@ -271,42 +271,42 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xnAN7vKG7ENhm5m8HfgTgJsxa1TWkv20TUQXMpI6St8=
+			U9jUifOPoJ63UFzfycNR4pc4MBjmNazCUEMoby8wHq0=
 			</data>
 		</dict>
 		<key>Headers/JWTClaimsSetVerifier.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zt59FumsG/A4J8Bv5rpN1CT6Z+VrCdtU2cKdVOrtWdI=
+			jx1QbJfSpJanHEpsbqwsEjm3D6J4lilccQFWIiLbsDk=
 			</data>
 		</dict>
 		<key>Headers/JWTCoding+ResultTypes.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6+krW7mVDUOrGFtPzpbQogtaE0QEXYLO5MobCHwXIE0=
+			im3g6mas7ne9rgGpfmIZTKZlCZa7ImX6k8xLhF/3WW4=
 			</data>
 		</dict>
 		<key>Headers/JWTCoding+VersionOne.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			en7O60xcH54g7hDf2i8tWIkI5/lIVHJSgja7uyet638=
+			tbyyTpI2DajehCb5IaChYqqMy2txc8gb781R+qdNFDE=
 			</data>
 		</dict>
 		<key>Headers/JWTCoding+VersionThree.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			S6N790H2j2D/xQQL9mw9NepMzZM1Rl6VJtP2sesfRIQ=
+			Ty2hIYR3JPKuRH1432Mp0l9Vto+ojdF/Rsk6UpFXP7I=
 			</data>
 		</dict>
 		<key>Headers/JWTCoding+VersionTwo.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+JlO7F4NuINg0nZAXvwtPTf0xe2JpUdGknd9vAWAPS4=
+			6NetNTPZIPTOerMRu4VyF/FmbrlDlNdlotZfxdzW6T0=
 			</data>
 		</dict>
 		<key>Headers/JWTCoding.h</key>
@@ -320,7 +320,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			F1c8S6DQCIbzYDXkDepc5sumfv/Qwsnsk4AR3iSxDcg=
+			A+WWAp0j1Xq+mIyBzu+TmGU95Zxce0ADuRrMUFT2/kI=
 			</data>
 		</dict>
 		<key>Headers/JWTCryptoKey.h</key>
@@ -334,7 +334,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			WkdSf3ecMUL3/+G+e/d84px46fuc8at6mU/xijQlWXY=
+			VM9OK5qB0LNwjOaZhiQyvTy4Jx12n6o5bGFR2DC8ftg=
 			</data>
 		</dict>
 		<key>Headers/JWTCryptoKeyExtractor.h</key>
@@ -348,28 +348,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+n7ENUJsWETGlnyW2M351+fK3el+8j/DFNScVyrykIU=
+			4W429aizEX7IXIwV3PZM4O2BsHnC6RUisw9DqnTz/fo=
 			</data>
 		</dict>
 		<key>Headers/JWTCryptoSecurity+ExternalRepresentation.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xvyZOw+Tu6o+6IDis1ud/sn0X7wSWtq2RqoOL0wg0go=
+			GqKU2I6fhIxv8327AhtnEGcOwOJeBC/VopLLpdy494A=
 			</data>
 		</dict>
 		<key>Headers/JWTCryptoSecurity+Extraction.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			CYpAAzIc6Rl3pG2zlGwvTZJ68dnhC/59cw3F0LzCUaE=
+			9Rkhl+lUsAoiYB03nvspTlMcA4PhnuvTk7U9cXeVbgY=
 			</data>
 		</dict>
 		<key>Headers/JWTCryptoSecurity.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gLbLN1EUrsGvqheaekTC7SMbczyFRxKQqjHcrvOBqNc=
+			XrAZ/XxOv+j8D+r/JHtNnoGRDBQrGu+hzFMVQF5QISE=
 			</data>
 		</dict>
 		<key>Headers/JWTDeprecations.h</key>
@@ -390,7 +390,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			X9yUIxlu8osxZPzK+Dro0bCHPLLnj3uffPiAzjnbb24=
+			eb0YPGqKPhYWDf/mRuR9MrmDsG83n8oWwtgXXrCQMfQ=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

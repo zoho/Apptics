@@ -4,9 +4,41 @@
 <dict>
 	<key>files</key>
 	<dict>
+		<key>Frameworks/KSCrash.framework/DemangleNodes.def</key>
+		<data>
+		xBmaP4Y6rsLH2pFHkgOZtsCzHAs=
+		</data>
+		<key>Frameworks/KSCrash.framework/Info.plist</key>
+		<data>
+		2lBtsia/UhZIza61t88K+Ybi114=
+		</data>
+		<key>Frameworks/KSCrash.framework/KSCrash</key>
+		<data>
+		LCRL8W6x/lt09+R0hO6oxXGMYv8=
+		</data>
+		<key>Frameworks/KSCrash.framework/PrivacyInfo.xcprivacy</key>
+		<data>
+		ROqN4g1jBrt0dxbAZYPuuaBFJGU=
+		</data>
+		<key>Frameworks/KSCrash.framework/ReferenceStorage.def</key>
+		<data>
+		jR7VZy/pseiQT6T6Fk56C4iq858=
+		</data>
+		<key>Frameworks/KSCrash.framework/StandardTypesMangling.def</key>
+		<data>
+		+r2FOeYf1fpCWSFEtDaKhoUICVQ=
+		</data>
+		<key>Frameworks/KSCrash.framework/ValueWitnessMangling.def</key>
+		<data>
+		2jmj7l5rSw0yVb/vlWAYkK/YBwk=
+		</data>
+		<key>Frameworks/KSCrash.framework/_CodeSignature/CodeResources</key>
+		<data>
+		rdHfk0vUYjPLGvaMlwxKyjbaQps=
+		</data>
 		<key>Headers/AppticsCrashKit.h</key>
 		<data>
-		lvJcscPwNKVBiKtKk/BYj+XA0S8=
+		TBbcIPlGw12+sSJMA3GIGixzNMM=
 		</data>
 		<key>Headers/KMPCrashReporter.h</key>
 		<data>
@@ -18,11 +50,11 @@
 		</data>
 		<key>Headers/ZACrashReportUploadOperation.h</key>
 		<data>
-		S+Jd0qe4gPC+D1XuWoHF3C1DEG0=
+		SBvvzf5rD6889ONftgcwD5rb9qI=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		b5h8g5zRLz9s5cuQMNwRxAX7pz0=
+		4KKVnYTZ4TdGUU+s0KWkofkOHOE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -35,11 +67,67 @@
 	</dict>
 	<key>files2</key>
 	<dict>
+		<key>Frameworks/KSCrash.framework/DemangleNodes.def</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			oyJFV1xUttG8trXqF7ElBCpkg9H1YPnFjDeqJl+AVb8=
+			</data>
+		</dict>
+		<key>Frameworks/KSCrash.framework/Info.plist</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			xh2Pw6vZYv79h+EEPBi+U2D6ASk8M6wkokuwDdMQjJY=
+			</data>
+		</dict>
+		<key>Frameworks/KSCrash.framework/KSCrash</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			RXb0MtVMwsjG61XELJAMv0FCdR9irm274vP00Gqxc/Q=
+			</data>
+		</dict>
+		<key>Frameworks/KSCrash.framework/PrivacyInfo.xcprivacy</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			vjkNbHv6pNs/IZB/9yt7MEOUipja1t89ALhP/UykWp0=
+			</data>
+		</dict>
+		<key>Frameworks/KSCrash.framework/ReferenceStorage.def</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Q8agmnG13APs12x57GA1VaTPEi/8bUbKlVCmUJU6Ut4=
+			</data>
+		</dict>
+		<key>Frameworks/KSCrash.framework/StandardTypesMangling.def</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			dY447ZQtS5k2v7D8xsk2TPAl4IVHfNXEk5Ppm8/pGxY=
+			</data>
+		</dict>
+		<key>Frameworks/KSCrash.framework/ValueWitnessMangling.def</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=
+			</data>
+		</dict>
+		<key>Frameworks/KSCrash.framework/_CodeSignature/CodeResources</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Puk3m2nEF4J/ChZjfFjSTM6J8vI/ymhftc4AT3VwKKU=
+			</data>
+		</dict>
 		<key>Headers/AppticsCrashKit.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jsBGAXx4tZbuibDAXOLQ/A0gU4NgUn1kvSUgoaBhGDM=
+			PelCQ9gHaVfSG1i0FzHl7gA8jWWTehBxTNp6LUe2bkI=
 			</data>
 		</dict>
 		<key>Headers/KMPCrashReporter.h</key>
@@ -60,7 +148,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			dsXVrGRW5loEc178CQR+TuYWbRjbq7TqPc/yC+dDdF8=
+			r2+1JnCXRgckSLar98BPrUn2Jd6eb+rCgQZqTXdKTGA=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

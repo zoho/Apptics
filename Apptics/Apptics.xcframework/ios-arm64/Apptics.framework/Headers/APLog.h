@@ -31,6 +31,23 @@
 // Key logs are concise runtime status logs shown even when verbose is disabled (ASCII bracket tags only).
 #define APLogKey(args...) ZLogKeyExtension(__FILE__,__LINE__,__func__,"-","key",args);
 
+// Status-declaring variants. The call site knows its own outcome, so it states it instead of
+// leaving ZLogKeyExtension to infer one from the message text. Prefer these for any message
+// whose tag could otherwise be decided by an interpolated runtime value (a customer screen or
+// event name, an NSError domain, a server status string). Plain APLogKey above still works and
+// still falls back to text classification.
+#define APLogKeyOK(args...) ZLogKeyExtension(__FILE__,__LINE__,__func__,"-","key-ok",args);
+#define APLogKeyFail(args...) ZLogKeyExtension(__FILE__,__LINE__,__func__,"-","key-fail",args);
+#define APLogKeySkip(args...) ZLogKeyExtension(__FILE__,__LINE__,__func__,"-","key-skip",args);
+#define APLogKeyProgress(args...) ZLogKeyExtension(__FILE__,__LINE__,__func__,"-","key-progress",args);
+
+// For the few sites whose outcome is only known at runtime (a server status field, a completion
+// BOOL). Keeps the tag tied to a real condition instead of to the rendered message text.
+// Pass `ok` as a plain BOOL variable computed on the line above: the preprocessor splits
+// macro arguments on commas and square brackets do NOT protect them, so an inline
+// [obj doThing:a, b] condition would be torn in half.
+#define APLogKeyResult(ok, args...) ZLogKeyExtension(__FILE__,__LINE__,__func__,"-",((ok) ? "key-ok" : "key-fail"),args);
+
 
 
 //For Framework use only

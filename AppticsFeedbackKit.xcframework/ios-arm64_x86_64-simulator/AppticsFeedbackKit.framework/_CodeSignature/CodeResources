@@ -10,7 +10,7 @@
 		</data>
 		<key>Headers/FKCustomHandler.h</key>
 		<data>
-		5okorWElF21jnj8193HXbyE0I3I=
+		Bexb5o1qXi6WfCyRCdzqYppZMbI=
 		</data>
 		<key>Headers/FeedbackDiagosticInfo.h</key>
 		<data>
@@ -42,7 +42,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		xjVownT0H//GMq5rJDGcSkAWoxY=
+		tKNmyKCpd3V5mxx9EGYlZeSWS0M=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -96,7 +96,7 @@
 		</data>
 		<key>ZBugSquashResources.bundle/Info.plist</key>
 		<data>
-		+p6+rvT43bElDSIPAN8CePAjV3A=
+		CApWSBpI7ogmVlSxspvH3usSPeQ=
 		</data>
 		<key>ZBugSquashResources.bundle/NewBugViewController.nib</key>
 		<data>
@@ -152,7 +152,7 @@
 		</data>
 		<key>ZBugSquashResources.bundle/_CodeSignature/CodeDirectory</key>
 		<data>
-		N0k+C+bPO0m58F7Pk2PszfURJdg=
+		AzzuKu7AJXM0oJvL2FenfPp5ih0=
 		</data>
 		<key>ZBugSquashResources.bundle/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -1246,7 +1246,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			BrM9apFk03oYlAvysT36DLlTvmQwltr6qKwIDGdP/Mc=
+			lhSEa6fnJVXrIZxqmYzvIvPAoGBM0nhhvCL+9bN3VpM=
 			</data>
 		</dict>
 		<key>Headers/FeedbackDiagosticInfo.h</key>
@@ -1376,7 +1376,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GCOxlwdzdwoH9rNgAh+Px/9TQOx736AeYZFNnAQKHqE=
+			Oh6+/DVTbnkDNJDK2UknN/a3zcZrEb1sRHuxvI+ByvU=
 			</data>
 		</dict>
 		<key>ZBugSquashResources.bundle/NewBugViewController.nib</key>
@@ -1474,7 +1474,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			R9GaWsKEBXWvOiIJuFCNOsFrjAcnDDC3uAncySl4x3Q=
+			xrURpdn3SjenK9juebZv60P932+gjqUyUDyBuHG6sp0=
 			</data>
 		</dict>
 		<key>ZBugSquashResources.bundle/_CodeSignature/CodeRequirements</key>

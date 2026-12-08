@@ -25,6 +25,7 @@ NS_ASSUME_NONNULL_BEGIN
 + (NSString*) getEdgeType;
 + (NSString*) getCurrentRadio;
 + (NSString*) getCurrentCarrier;
++ (NSString*) carrierNameOrEmpty:(nullable NSString*) carrierName;
 + (NSString*) getOsVersion;
 + (NSString*) getBundleID;
 + (NSString*) getAppName;
@@ -78,6 +79,7 @@ NS_ASSUME_NONNULL_BEGIN
 +(NSString*) getRam;
 +(NSString*) getTotalRam;
 + (NSString *)getZaInfoFilePath;
++ (NSDictionary *)zaInfoDictionary;
 @end
 
 @interface APDeviceInfo : NSObject

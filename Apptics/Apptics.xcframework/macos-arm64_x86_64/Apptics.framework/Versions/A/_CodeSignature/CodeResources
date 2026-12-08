@@ -6,7 +6,7 @@
 	<dict>
 		<key>Resources/AppticsResources_macOS.bundle/Contents/Info.plist</key>
 		<data>
-		+fGDWILcWeT6GdUyS/qE7HruaBg=
+		Mzkarr7my2NwvgBCVNGJVNkjFro=
 		</data>
 		<key>Resources/AppticsResources_macOS.bundle/Contents/Resources/Base.lproj/ZAnalyticsLocalizable.strings</key>
 		<dict>
@@ -212,7 +212,7 @@
 		</dict>
 		<key>Resources/AppticsResources_macOS.bundle/Contents/Resources/sdkProp_info.plist</key>
 		<data>
-		zOJAxpeDeIIrYoJ09lND3rZD6OI=
+		9RNVFj/1ijsKRjNtftRKvr3YegI=
 		</data>
 		<key>Resources/AppticsResources_macOS.bundle/Contents/Resources/sv.lproj/ZAnalyticsLocalizable.strings</key>
 		<dict>
@@ -261,7 +261,7 @@
 		</dict>
 		<key>Resources/Info.plist</key>
 		<data>
-		rlrc+sqcaDFoasJtPNrK7huTtjw=
+		nRFauNqkJ1dPELADAa5KFCc72ng=
 		</data>
 		<key>Resources/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -274,7 +274,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+aU89oofks1slzuOMVZZXEfAFp3BXF02YvWRzAiYS2Q=
+			YBZv/eimyBXB6kMGP/9Lu6bSR6/m1iBto7/FmhwC1j8=
 			</data>
 		</dict>
 		<key>Headers/APArchiverUtil.h</key>
@@ -302,7 +302,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			aTXjRUfSuvsNkfk5lWHjuvN/wqo12BtsNuTQj7BqUh8=
+			0eZFq6rIWjMXadysSxOpsGMhAA+Ixt2RGzp68fuFJCc=
 			</data>
 		</dict>
 		<key>Headers/APEventsEnum.h</key>
@@ -323,7 +323,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			SHMgKATivWGaY+MAR410/qCxxxWc3nVVYSyXNAutHso=
+			AXMcvUdU4GAPHIj/+Ain9xhTdwHDjFT6/DqmQFT8ALQ=
+			</data>
+		</dict>
+		<key>Headers/APQueueSupport.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			KYtUEKQ7rOFwhTjvj+HBzHxh+4HxOxq92OlCZrCuo1U=
 			</data>
 		</dict>
 		<key>Headers/APRateusObject.h</key>
@@ -358,21 +365,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			uOw+p11PmPCKIn4IfncNGdxhFtpl1n7w7G80syaaIg4=
+			FU8hFcYPaYfZL4q1GfiDZFPDjGkS0rzvIqjba3ulcsM=
+			</data>
+		</dict>
+		<key>Headers/Apptics-Swift.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			w7HIPuf1Y4e/bcVjQD26XNQSnmBwiJvAGPIFjbB0zB0=
 			</data>
 		</dict>
 		<key>Headers/Apptics.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PyPESMrVQH8vLdzIgS0KZ/7cxM+9WUMQq41R2upprBo=
+			Y2AGYSkn/hoI+g5J/Fsb5LPMkBEKkIm1+EbPwXP8NO8=
 			</data>
 		</dict>
 		<key>Headers/AppticsConfig.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			JawdcdQlpJMyxw5QaZXEkhywbsD6UO+AckmdNf2rTsA=
+			fwUce99MH964WyHDrPxVETZpQDyS9v8rwHMFr6PTEvs=
 			</data>
 		</dict>
 		<key>Headers/MultipleDC.h</key>
@@ -421,7 +435,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jpdwJfzrlBwT/0L2OylV65YHhEkgPKxXK/CRD132TjU=
+			0SWA9/YviSzRfBVDEagrPWSswBwVN690Ww5nUihjGsk=
 			</data>
 		</dict>
 		<key>Headers/ZAConstants.h</key>
@@ -435,14 +449,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			w9l6IkNUDi7zuQJfDpltbISuAn/ZS9YurXu+h+QOn/w=
+			QnK88eLaa/34Efb/Y7SD6wpHsPnruQhCm553wc62jWc=
 			</data>
 		</dict>
 		<key>Headers/ZAEnums.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			l5WA3P7c+iK+BatE7YnIbJAFBMQalAQUt+0qnTGm9tw=
+			i3ONc1yTG/BO0xIyNHVCui7N2bO1D96n7eAgks2hxNM=
 			</data>
 		</dict>
 		<key>Headers/ZAEvent.h</key>
@@ -470,7 +484,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Eq5Ec5RQyrx7LTnSYwNhCEpiNrgXzUb4PnxMqwr67ho=
+			4OssCjzQqMoUy+iwgqo5FEssOfapP6KNEuMFS55SITw=
 			</data>
 		</dict>
 		<key>Headers/ZAJSONString.h</key>
@@ -484,7 +498,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PaB57+tr5Df0dgMDjCQwcAuH5/iEczyCl0+Q3K+RHJA=
+			hTO+W+ED1kIGSs8VhwHa+vD+wSNfY7Q4qFkACTUFtg4=
 			</data>
 		</dict>
 		<key>Headers/ZAMacros.h</key>
@@ -498,42 +512,42 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			TzAZx1C7qXi6VmhZ1s+PmQhUxEZpHnsTyxSFu84pF8A=
+			EBdsqWmWZ2dB6t1+PGJjQSwWpoxW1ZVDPUk760Qz4L8=
 			</data>
 		</dict>
 		<key>Headers/ZANetworking.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			y+DxyhA4Tr/nhTW7wmooPrMtsXwNHeF+/bbmX9XSafc=
+			At5vf/ZI+Dvov1vXeLzOgiaWip+V1ePE0ifL/MVHzrc=
 			</data>
 		</dict>
 		<key>Headers/ZANonFatalsUploadOperation.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tCl5ADt1FMIo1o9qJtj5NrY5RYZvGFWt102Sb4tyM7c=
+			iQY8fggkcDbiMxgUVAUzEUCiGdgDdKoe2pdGz6+x9oE=
 			</data>
 		</dict>
 		<key>Headers/ZAObject.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8YXXJckKI01L1X2o+xHzIza+lL5un5pL3AVvib89JVs=
+			5ru3kdKJROh23zuXcrOvkjHjdEQTrGMo3XpUw1jnANM=
 			</data>
 		</dict>
 		<key>Headers/ZAPIIManager.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZR8alS7iqsqGiLoIN4wtMhZStKIEzcRgpARZhfDzcZc=
+			GK5WTzqW1BXGgXy4D+5iHuHF6Wwv8o653K4MAHdCAQ4=
 			</data>
 		</dict>
 		<key>Headers/ZAPIManager.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7FYfOkswNblk3sPWmxtC4x1hV+a8kAz4YOVK0kPZN3k=
+			KqEp6UApEVroyqaXDh96SWLZby5Qjp2e3qjI3yRQcRo=
 			</data>
 		</dict>
 		<key>Headers/ZAPrivate.h</key>
@@ -561,14 +575,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			MsiKyPjoebtNNBps8rlls48XSpWaEgwaoXbaxcRQAIg=
+			jdxVytzB20n0fFakLfMe5rDPjltITFY7qpTMIt6rWF8=
 			</data>
 		</dict>
 		<key>Headers/ZASystemProperties.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PCht/qmNUU9PhZg4zxVCrHJsHAf+7dKFJmZ9Bu6FBG0=
+			Yryd2hgNvKWVjCbNPnGz+SJWlAcb3WhfZeWN+s4pwp8=
 			</data>
 		</dict>
 		<key>Headers/ZAnalyticsNSApplication.h</key>
@@ -578,18 +592,88 @@
 			7+khz4hYQzQQ9D+Y10mDxHb4NQpqBYGWKBSc9goE83Y=
 			</data>
 		</dict>
+		<key>Modules/Apptics.swiftmodule/arm64-apple-macos.abi.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			s7BYFGtq9FuCp5gSEYvj+pvEglyeRhdpXB4EQwLnsVs=
+			</data>
+		</dict>
+		<key>Modules/Apptics.swiftmodule/arm64-apple-macos.private.swiftinterface</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			zs7QAKvC4XRU6Hsqr1/rrXm8LqGEh9o898O3S9GNRr8=
+			</data>
+		</dict>
+		<key>Modules/Apptics.swiftmodule/arm64-apple-macos.swiftdoc</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			EEJeImFa3zfox5T2bIO/hm6lXPdXYzzR44KMNqvFEzk=
+			</data>
+		</dict>
+		<key>Modules/Apptics.swiftmodule/arm64-apple-macos.swiftinterface</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			zs7QAKvC4XRU6Hsqr1/rrXm8LqGEh9o898O3S9GNRr8=
+			</data>
+		</dict>
+		<key>Modules/Apptics.swiftmodule/arm64-apple-macos.swiftmodule</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			lXV0y92U31l5lfwPUMugCa4SRTwnjnoyAK+CtqDbHFg=
+			</data>
+		</dict>
+		<key>Modules/Apptics.swiftmodule/x86_64-apple-macos.abi.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			s7BYFGtq9FuCp5gSEYvj+pvEglyeRhdpXB4EQwLnsVs=
+			</data>
+		</dict>
+		<key>Modules/Apptics.swiftmodule/x86_64-apple-macos.private.swiftinterface</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			uPJILDJ499kZMhH88auj1JgHByDS8KZpkwO1djp/DAI=
+			</data>
+		</dict>
+		<key>Modules/Apptics.swiftmodule/x86_64-apple-macos.swiftdoc</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			K+G6HXNPkjvJH1iDNENeG9DOVKs5MLKLvuyd67DaO5A=
+			</data>
+		</dict>
+		<key>Modules/Apptics.swiftmodule/x86_64-apple-macos.swiftinterface</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			uPJILDJ499kZMhH88auj1JgHByDS8KZpkwO1djp/DAI=
+			</data>
+		</dict>
+		<key>Modules/Apptics.swiftmodule/x86_64-apple-macos.swiftmodule</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			6zvkJ/daOIdc7R5wtw6OEt2dGnhO1UDBsvj2L//Ic2Q=
+			</data>
+		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kamQl75vu/2TVYZvrmLu2qjZDUkzRpgeh7xx6gwyPCM=
+			07/8bnvE0c2X58yVqdHAJLftkvMrfYCG3UIeqxoeKHs=
 			</data>
 		</dict>
 		<key>Resources/AppticsResources_macOS.bundle/Contents/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0q7xghEkXXyq6WlF4mqjjujLF4ucuoX95R7NF4Q3WQ4=
+			jMhynJV2WbNfTN8JDpOCQKx+amgul5w1r17ZAzsmdCI=
 			</data>
 		</dict>
 		<key>Resources/AppticsResources_macOS.bundle/Contents/Resources/Base.lproj/ZAnalyticsLocalizable.strings</key>
@@ -801,7 +885,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PNp3dMlIRd3TZohyU0kLJ4HusoHuuyNyL+71LTQ9EgQ=
+			HBj78fE5GgL2Qpq9+apU/kAZ33t2fEgJ4eTMI5BaACE=
 			</data>
 		</dict>
 		<key>Resources/AppticsResources_macOS.bundle/Contents/Resources/sv.lproj/ZAnalyticsLocalizable.strings</key>
@@ -853,7 +937,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			z2V0cnrIheesmluLrxvOdiaqoiBIvTT9rjIQCSneRJs=
+			q0N/0BD1TypIMyvujuebVV73rU6gpDwtjFTDfVYt7/U=
 			</data>
 		</dict>
 		<key>Resources/PrivacyInfo.xcprivacy</key>

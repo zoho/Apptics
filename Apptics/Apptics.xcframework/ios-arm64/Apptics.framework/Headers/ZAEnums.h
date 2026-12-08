@@ -64,6 +64,7 @@ typedef NS_ENUM(NSInteger, JURLPath)
   JURLPathRegisterUserWithOrg,
   JURLPathUnRegisterUserWithOrg,
   JURLPathUpdateDevicePreference,
+  JURLPathGetSDKConfig,
   JURLPathDefault
 };
 
@@ -81,6 +82,47 @@ typedef NS_ENUM(NSInteger, JAStatus)
 
 static NSString* const kApstatusSuccess = @"success";
 static NSString* const kApstatusFailure = @"failure";
+
+// Server error codes, returned in the `error_code` field of a `result: failure` response.
+// Source of truth: Zoho Learn > Zoho Apptics > Mobile SDK APIs > Error Codes.
+// This list can drift from the server; APErrorCodeCategoryUnrecognised is what surfaces that.
+static NSString* const kAPErrorCodeInvalidApiKey       = @"INVALID_API_KEY";
+static NSString* const kAPErrorCodeInvalidAttempt      = @"INVALID_ATTEMPT";
+static NSString* const kAPErrorCodeNotAuthenticated    = @"NOT_AUTHENTICATED";
+static NSString* const kAPErrorCodeUnauthorized        = @"UNAUTHORIZED";
+static NSString* const kAPErrorCodeInvalidInputStream  = @"INVALID_INPUTSTREAM";
+static NSString* const kAPErrorCodeSessionTokenExpired = @"SESSION_TOKEN_EXPIRED";
+static NSString* const kAPErrorCodeInvalidData         = @"INVALID_DATA";
+static NSString* const kAPErrorCodeInvalidUuid         = @"INVALID_UUID";
+static NSString* const kAPErrorCodeInvalidToken        = @"INVALID_TOKEN";
+static NSString* const kAPErrorCodeInvalidSessionToken = @"INVALID_SESSION_TOKEN";
+static NSString* const kAPErrorCodeOtherException      = @"OTHER_EXCEPTION";
+static NSString* const kAPErrorCodeInvalidSdkKey       = @"INVALID_SDK_KEY";
+static NSString* const kAPErrorCodeInvalidDeviceId     = @"INVALID_DEVICEID";
+static NSString* const kAPErrorCodeInvalidAaid         = @"INVALID_AAID";
+static NSString* const kAPErrorCodeInvalidPlatform     = @"INVALID_PLATFORM";
+static NSString* const kAPErrorCodeInvalidBrand        = @"INVALID_BRAND";
+static NSString* const kAPErrorCodeInvalidParam        = @"INVALID_PARAM";
+static NSString* const kAPErrorCodeInvalidProjectId    = @"INVALID_PROJECTID";
+static NSString* const kAPErrorCodeInvalidFramework    = @"INVALID_FRAMEWORK";
+static NSString* const kAPErrorCodeTokenCreationFailed = @"TOKEN_CREATION_FAILED";
+
+// What a rejection means for whoever reads the log. The category is informational: it changes
+// what is reported, never what the SDK does about it.
+typedef NS_ENUM(NSUInteger, APErrorCodeCategory) {
+    // Not in the documented set above: the server added a code, or this list went stale.
+    APErrorCodeCategoryUnrecognised = 0,
+    // The integrator's key, project, platform or brand is wrong. Nothing to retry.
+    // INVALID_ATTEMPT sits here because the docs say INVALID_API_KEY is masked by it, but it
+    // also covers SDK-side causes (jwt decode, gzip) and stale identifiers after a DC switch.
+    APErrorCodeCategoryMisconfiguration,
+    // Expected token lifecycle. The SDK recovers on its own.
+    APErrorCodeCategoryAuthLifecycle,
+    // The SDK built a bad request. Should not happen in the field; worth reporting upstream.
+    APErrorCodeCategoryPayloadBug,
+    // Server-side failure. Retryable.
+    APErrorCodeCategoryServerSide,
+};
 
 typedef NS_ENUM(NSInteger, APTrackingStatus)
 {
