@@ -10,11 +10,11 @@
 		</data>
 		<key>AppticsResources_tvOS.bundle/Info.plist</key>
 		<data>
-		Pi/WWGSEmbRtH4k0dxux+V8RCBE=
+		GQQaIt20iQygC6kOJ3kjDwMm4rM=
 		</data>
 		<key>AppticsResources_tvOS.bundle/_CodeSignature/CodeDirectory</key>
 		<data>
-		dyfCuWdKogTyrMTNkOW8r5e4Rfg=
+		xr8eWWTOiCltquEZqJyha03+zOE=
 		</data>
 		<key>AppticsResources_tvOS.bundle/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>AppticsResources_tvOS.bundle/_CodeSignature/CodeResources</key>
 		<data>
-		B992iAj0dY45WJFke2c49x/sAnE=
+		nOLohmNMBZb5VCYQtmxwAmHtwJM=
 		</data>
 		<key>AppticsResources_tvOS.bundle/_CodeSignature/CodeSignature</key>
 		<data>
@@ -219,7 +219,7 @@
 		</dict>
 		<key>AppticsResources_tvOS.bundle/sdkProp_info.plist</key>
 		<data>
-		8SH4sPrPow3no9Z7VcXMrbIC3i0=
+		TNj50KT8PW7eIFwk9iTcLgK23LE=
 		</data>
 		<key>AppticsResources_tvOS.bundle/sv.lproj/ZAnalyticsLocalizable.strings</key>
 		<dict>
@@ -268,7 +268,7 @@
 		</dict>
 		<key>Headers/APAAAUtil.h</key>
 		<data>
-		2fUEkI9vbbVqVckq4fBwT2dTaew=
+		p22TkufahdtceGmn0D2H8LSpNJI=
 		</data>
 		<key>Headers/APArchiverUtil.h</key>
 		<data>
@@ -456,11 +456,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		4r9/zwlE4A9guVy0cx3TOanuxNY=
+		73D+/vHvgqj41wxBDHWO6kyoDpk=
 		</data>
 		<key>Modules/Apptics.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<data>
-		+v+nOoqPj09wWqGT0xcXNycPjM0=
+		OR2V1UKbFA0ewlIgqj94614QHP4=
 		</data>
 		<key>Modules/Apptics.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
@@ -476,11 +476,11 @@
 		</data>
 		<key>Modules/Apptics.swiftmodule/arm64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		vVLfJJdoKGuEywXsty0NXei15nc=
+		gOVYRRU2Hfa6AbpozUXj2j6lJtE=
 		</data>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<data>
-		+v+nOoqPj09wWqGT0xcXNycPjM0=
+		OR2V1UKbFA0ewlIgqj94614QHP4=
 		</data>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
@@ -496,7 +496,7 @@
 		</data>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-tvos-simulator.swiftmodule</key>
 		<data>
-		F8VTP+taSxoSgzVrHTXhKJzVIko=
+		/fS9p88Ah0ZIT7vwQ+A2ZZEPciA=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -520,14 +520,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3btXwMgMjZsra2ToJime1WZHS3vUGu+2VRl52PhNvKo=
+			bQwH++SJaCKFW5dZikzTYrFkqSPEYiqXxUWTEhxHeL8=
 			</data>
 		</dict>
 		<key>AppticsResources_tvOS.bundle/_CodeSignature/CodeDirectory</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mA087CXKOkfJvhI8JFcBnHis7AmyPqoqEYuEHtAaBkc=
+			VpPV44cWLCsN+KJYY31AMK8S0sSZnhE2ibHwRWe+PMg=
 			</data>
 		</dict>
 		<key>AppticsResources_tvOS.bundle/_CodeSignature/CodeRequirements</key>
@@ -541,7 +541,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7rU8a64/7bArhUrNhJElfkDOR0FrT9x59YVcigYPxC0=
+			9QOhuRIGtyhf3gL/MMDHso0xyy/50Dq2uHRqsgbaGcE=
 			</data>
 		</dict>
 		<key>AppticsResources_tvOS.bundle/_CodeSignature/CodeSignature</key>
@@ -744,7 +744,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LqCGgKNHQQtpPFNMxfRoUwFzhuSWfL52gbe0JAdofec=
+			13aqZ4x/SeeEbQ6SLOXs+DAvGbULI/co3mGSnAKypWY=
 			</data>
 		</dict>
 		<key>AppticsResources_tvOS.bundle/sv.lproj/ZAnalyticsLocalizable.strings</key>
@@ -796,7 +796,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YBZv/eimyBXB6kMGP/9Lu6bSR6/m1iBto7/FmhwC1j8=
+			rc3Kee+/aNH5vj4ddE5SQB2RVh0vb+NlrQhgjPKXhVA=
 			</data>
 		</dict>
 		<key>Headers/APArchiverUtil.h</key>
@@ -1125,7 +1125,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			s7BYFGtq9FuCp5gSEYvj+pvEglyeRhdpXB4EQwLnsVs=
+			s8dah4bvMxL/YC9bZNNF8i/vwiFDSRRgeCsa1tzVWvU=
 			</data>
 		</dict>
 		<key>Modules/Apptics.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
@@ -1153,14 +1153,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			AecZ2oKS1cv2eh+OJaZKS5mKLDaAYEZGaZWQnB2ybf4=
+			OAoVxrPzYOM9gC+pNcQseJa20SNM1wgB2tKQXRHIkd0=
 			</data>
 		</dict>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			s7BYFGtq9FuCp5gSEYvj+pvEglyeRhdpXB4EQwLnsVs=
+			s8dah4bvMxL/YC9bZNNF8i/vwiFDSRRgeCsa1tzVWvU=
 			</data>
 		</dict>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
@@ -1188,7 +1188,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9ZZLTDwK5PCDj29JQmo1v8kCqMwL6hoq9ShLfOTD9L0=
+			2FWIFErGca9PDHbzsHpIEDxetjz1Cajq638mqL32OW4=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

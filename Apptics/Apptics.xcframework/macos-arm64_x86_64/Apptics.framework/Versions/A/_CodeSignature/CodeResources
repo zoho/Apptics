@@ -6,7 +6,7 @@
 	<dict>
 		<key>Resources/AppticsResources_macOS.bundle/Contents/Info.plist</key>
 		<data>
-		Mzkarr7my2NwvgBCVNGJVNkjFro=
+		ZAHnb9NrpTDqUU/D/FZyoFlzJac=
 		</data>
 		<key>Resources/AppticsResources_macOS.bundle/Contents/Resources/Base.lproj/ZAnalyticsLocalizable.strings</key>
 		<dict>
@@ -212,7 +212,7 @@
 		</dict>
 		<key>Resources/AppticsResources_macOS.bundle/Contents/Resources/sdkProp_info.plist</key>
 		<data>
-		9RNVFj/1ijsKRjNtftRKvr3YegI=
+		eFpLp4DMmbh3vX0C6y6/jAHX0R8=
 		</data>
 		<key>Resources/AppticsResources_macOS.bundle/Contents/Resources/sv.lproj/ZAnalyticsLocalizable.strings</key>
 		<dict>
@@ -261,7 +261,7 @@
 		</dict>
 		<key>Resources/Info.plist</key>
 		<data>
-		nRFauNqkJ1dPELADAa5KFCc72ng=
+		d1YtnPyZJe65nxWmm+cNJrXkBhQ=
 		</data>
 		<key>Resources/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -274,7 +274,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YBZv/eimyBXB6kMGP/9Lu6bSR6/m1iBto7/FmhwC1j8=
+			rc3Kee+/aNH5vj4ddE5SQB2RVh0vb+NlrQhgjPKXhVA=
 			</data>
 		</dict>
 		<key>Headers/APArchiverUtil.h</key>
@@ -596,7 +596,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			s7BYFGtq9FuCp5gSEYvj+pvEglyeRhdpXB4EQwLnsVs=
+			s8dah4bvMxL/YC9bZNNF8i/vwiFDSRRgeCsa1tzVWvU=
 			</data>
 		</dict>
 		<key>Modules/Apptics.swiftmodule/arm64-apple-macos.private.swiftinterface</key>
@@ -624,14 +624,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lXV0y92U31l5lfwPUMugCa4SRTwnjnoyAK+CtqDbHFg=
+			O66DjOP5MRQMHcL05PyfuNmX5Ntwp+wk1/Fekf1xJGw=
 			</data>
 		</dict>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-macos.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			s7BYFGtq9FuCp5gSEYvj+pvEglyeRhdpXB4EQwLnsVs=
+			s8dah4bvMxL/YC9bZNNF8i/vwiFDSRRgeCsa1tzVWvU=
 			</data>
 		</dict>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-macos.private.swiftinterface</key>
@@ -659,7 +659,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6zvkJ/daOIdc7R5wtw6OEt2dGnhO1UDBsvj2L//Ic2Q=
+			qmx3vTWcIvLVAPKaL0bu4tlebo3kLoPlhy4XGE6srBk=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -673,7 +673,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jMhynJV2WbNfTN8JDpOCQKx+amgul5w1r17ZAzsmdCI=
+			ABtSkR7TmuE8TOQSBtHuMsnaU65r75ZfGuV6QHZIFbI=
 			</data>
 		</dict>
 		<key>Resources/AppticsResources_macOS.bundle/Contents/Resources/Base.lproj/ZAnalyticsLocalizable.strings</key>
@@ -885,7 +885,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			HBj78fE5GgL2Qpq9+apU/kAZ33t2fEgJ4eTMI5BaACE=
+			8XrbZkJG2+GbrSm+w6UGsG1znJEKaoDyWfNbbgQioFo=
 			</data>
 		</dict>
 		<key>Resources/AppticsResources_macOS.bundle/Contents/Resources/sv.lproj/ZAnalyticsLocalizable.strings</key>
@@ -937,7 +937,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			q0N/0BD1TypIMyvujuebVV73rU6gpDwtjFTDfVYt7/U=
+			lW5gD9BqYn080IWGEia76/BKy0gdeMABIQgfTgtE40g=
 			</data>
 		</dict>
 		<key>Resources/PrivacyInfo.xcprivacy</key>

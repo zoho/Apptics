@@ -43,6 +43,10 @@ typedef void (^ apiRequestFailureBlock)(NSURLResponse *response, NSError *error)
 - (BOOL) hasMigrationTokenForDeviceAdd;
 /// Ends the device migration's hold on token requests (device/add finished, whatever the outcome).
 + (void) openDeviceMigrationGate;
+/// device/add finished a migration: whether its reply carried the device token. Without one, INVALID_UUID is no
+/// longer retried as a migration in this launch (that only issued another token-less device/add, every ~20 s);
+/// the UUID reset and re-registration recovery runs instead.
++ (void) noteMigrationDeviceAddReturnedToken:(BOOL)gotToken;
 - (void) setHeaderFields:(NSMutableURLRequest*) request migrateDevice : (bool) migrate;
 - (void) removeRefreshToken;
 - (void) removeTokenTime;
