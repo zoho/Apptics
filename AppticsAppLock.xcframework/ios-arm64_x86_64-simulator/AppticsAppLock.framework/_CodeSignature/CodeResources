@@ -10,7 +10,7 @@
 		</data>
 		<key>Modules/AppticsAppLock.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		b6MaSHxomOwh8uDMavBBPhZOneA=
+		G0n37sDr0DOoRmMy29PCMSozkWk=
 		</data>
 		<key>Modules/AppticsAppLock.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -26,11 +26,11 @@
 		</data>
 		<key>Modules/AppticsAppLock.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		mIGf61VZF683BQKX7xf4vClDmoY=
+		xzEf085U/8MwhG+c4k4s87gJeow=
 		</data>
 		<key>Modules/AppticsAppLock.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		b6MaSHxomOwh8uDMavBBPhZOneA=
+		G0n37sDr0DOoRmMy29PCMSozkWk=
 		</data>
 		<key>Modules/AppticsAppLock.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>Modules/AppticsAppLock.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		+8Ej2qh5mVAafSp43SmcVcU/Pn0=
+		s5s6ar8/H4/aaxL5gNGXyFM40oI=
 		</data>
 		<key>ar.lproj/Localizable.strings</key>
 		<dict>
@@ -284,7 +284,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lSzRHvc/3jX/IzJlFNzjTkP5nPTvtljr7QM9uA3eeLA=
+			yhNrJc150+8pPDmfQkCMlF/07ThuXk78Ri2m7asgWdo=
 			</data>
 		</dict>
 		<key>Modules/AppticsAppLock.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -312,14 +312,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ywOpf7TTer6CMApJ+gsEwl+9lT4pYIWWHKkVDwqlGL8=
+			ZPfHQZSt9/KwzwroGYWW8mtbCiHhIrhnY3+JTXLR87M=
 			</data>
 		</dict>
 		<key>Modules/AppticsAppLock.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lSzRHvc/3jX/IzJlFNzjTkP5nPTvtljr7QM9uA3eeLA=
+			yhNrJc150+8pPDmfQkCMlF/07ThuXk78Ri2m7asgWdo=
 			</data>
 		</dict>
 		<key>Modules/AppticsAppLock.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -347,7 +347,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2HH8q/K/gkOqm7lLzAjkCpbn9ahkKyq0iu1KCIVePcE=
+			tznmu2PhL15Rcchhcuw0dG24JfD5ETziBGHaBvLYZt4=
 			</data>
 		</dict>
 		<key>ar.lproj/Localizable.strings</key>

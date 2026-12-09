@@ -92,6 +92,13 @@ typedef void (^APUploadResultHandler)(NSURLResponse * _Nullable response, NSDict
 /// YES when the server is rate limiting the request (URL_ROLLING_THROTTLES_LIMIT_EXCEEDED or another throttle error
 /// code). It comes back as HTTP 400 but means "slow down", not "bad data": treat it like 429.
 + (BOOL)isThrottleErrorCode:(nullable NSString *)errorCode;
+/// featureflag/evaluate query: deviceid (always), then userid, customergroupid and flagkeys when present (empty, nil
+/// and NSNull are left out). Ids are plain, as for getupdates. Values are percent-encoded; commas in flagkeys stay as
+/// they are.
++ (NSString *)featureFlagEvaluateQueryWithDeviceId:(nullable NSString *)deviceId
+                                            userId:(nullable NSString *)userId
+                                   customerGroupId:(nullable id)customerGroupId
+                                          flagKeys:(nullable NSString *)flagKeys;
 /// Wait before the next attempt after `attempts` uploads the server failed: 1 min, 5 min, 15 min, 1 h, 3 h, 6 h, then
 /// 12 h. Rows are still kept; only the 7-day purge removes rows that never get through.
 + (long long)uploadRetryBackoffMillisForAttempt:(NSInteger)attempts;

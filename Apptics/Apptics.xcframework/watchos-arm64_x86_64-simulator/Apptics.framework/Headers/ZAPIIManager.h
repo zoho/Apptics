@@ -178,6 +178,8 @@ NS_ASSUME_NONNULL_BEGIN
 // Per-module tracking gates driven by the getsdkconfig / getupdates v2 tracking_status map.
 - (BOOL) trackingEnabled; // global getsdkconfig "tracking_enabled" switch (default YES)
 - (BOOL) isModuleEnabled:(NSInteger)moduleId;
+// Like isModuleEnabled: but a module with no stored entry counts as OFF (used by opt-in modules such as feature flags).
+- (BOOL) isModuleExplicitlyEnabled:(NSInteger)moduleId;
 - (BOOL) mergeTrackingStatus:(NSDictionary * _Nullable)trackingStatus;
 - (BOOL) eventTrackingEnabled;
 - (BOOL) apiTrackingEnabled;
