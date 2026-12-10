@@ -1,27 +1,27 @@
 // swift-interface-format-version: 1.0
 // swift-compiler-version: Apple Swift version 6.4.2 effective-5.10 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
-// swift-module-flags: -target arm64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name AppticsHeatmap
+// swift-module-flags: -target arm64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name AppticsHeatmap -module-alias Module___AppticsHeatmap=AppticsHeatmap -module-alias Module____StringProcessing=_StringProcessing -module-alias Module____SwiftConcurrencyShims=_SwiftConcurrencyShims -module-alias Module____Concurrency=_Concurrency -module-alias Module___SwiftUI=SwiftUI -module-alias Module___UIKit=UIKit
 // swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.2
-@_exported import AppticsHeatmap
+@_exported import Module___AppticsHeatmap
 import Foundation
 import Swift
-import SwiftUI
-import UIKit
-import _Concurrency
-import _StringProcessing
-import _SwiftConcurrencyShims
+import Module___SwiftUI
+import Module___UIKit
+import Module____Concurrency
+import Module____StringProcessing
+import Module____SwiftConcurrencyShims
 @available(iOS 15.0, *)
-extension SwiftUICore::View {
-  @_Concurrency::MainActor @preconcurrency public func appticsHeatmapScreen(_ screenName: Swift::String) -> some SwiftUICore::View
+extension SwiftUICore.View {
+  @Module____Concurrency.MainActor @preconcurrency public func appticsHeatmapScreen(_ screenName: Swift.String) -> some SwiftUICore.View
   
 }
 @available(iOS 15.0, *)
-extension SwiftUICore::View {
-  @_Concurrency::MainActor @preconcurrency public func appticsHeatmapScroll() -> some SwiftUICore::View
+extension SwiftUICore.View {
+  @Module____Concurrency.MainActor @preconcurrency public func appticsHeatmapScroll() -> some SwiftUICore.View
   
 }
 @available(iOS 15.0, *)
-extension SwiftUICore::View {
-  @_Concurrency::MainActor @preconcurrency public func appticsHeatmapInteraction(label: Swift::String, isClickable: Swift::Bool = true) -> some SwiftUICore::View
+extension SwiftUICore.View {
+  @Module____Concurrency.MainActor @preconcurrency public func appticsHeatmapInteraction(label: Swift.String, isClickable: Swift.Bool = true) -> some SwiftUICore.View
   
 }

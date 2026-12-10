@@ -22,15 +22,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		kyU/f0YdCHeFpuUt2EduIF/vKh8=
+		RSCfFtx6TODaSNlJOpSotD2NlI8=
 		</data>
 		<key>Modules/AppticsHeatmap.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		FNupV+M/FOsZAphAcUS03pQSL00=
+		OYiNvZG6bzyP7umJmngoeNBqWKY=
 		</data>
 		<key>Modules/AppticsHeatmap.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		bamRr5KdDwJ44bAuOnYiuUNH8p0=
+		68D3vnmkmKEqL/HuqVUR+ct9O0w=
 		</data>
 		<key>Modules/AppticsHeatmap.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -38,19 +38,19 @@
 		</data>
 		<key>Modules/AppticsHeatmap.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		bamRr5KdDwJ44bAuOnYiuUNH8p0=
+		68D3vnmkmKEqL/HuqVUR+ct9O0w=
 		</data>
 		<key>Modules/AppticsHeatmap.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		gIQNLy2ONyV46GjukRyhTkl1dmY=
+		AfXZ7AnRdKpwjQozmjv8giBtNd8=
 		</data>
 		<key>Modules/AppticsHeatmap.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		FNupV+M/FOsZAphAcUS03pQSL00=
+		OYiNvZG6bzyP7umJmngoeNBqWKY=
 		</data>
 		<key>Modules/AppticsHeatmap.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		TaKqIUDS5asLXCsaG7Y3avSPTbA=
+		Vyl2XAoVXQW4zCvK2vnwIpNxel0=
 		</data>
 		<key>Modules/AppticsHeatmap.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -58,11 +58,11 @@
 		</data>
 		<key>Modules/AppticsHeatmap.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		TaKqIUDS5asLXCsaG7Y3avSPTbA=
+		Vyl2XAoVXQW4zCvK2vnwIpNxel0=
 		</data>
 		<key>Modules/AppticsHeatmap.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		6Lfc9jlRL2HKWq6qmYqBS7WI7X4=
+		PD8iy6mA2E27AXeKcuKIkqlqmsU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -107,14 +107,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CTO9HFRxNjGiZkCWqzTas4q0g/kmyb5NsX+kVt3TRao=
+			HAgn2Wo89aFCiY/01iWzaSbO1Q8lLlw78jWwCO6CQ9M=
 			</data>
 		</dict>
 		<key>Modules/AppticsHeatmap.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ySdQ88FC0/oOyrv1p7BYm9NOuJN6/SqxiKQTdNjADD0=
+			UL/I1UwTZmqt7t/t/LiI32pjxHhwKAwY8pu+Dr6/Nd4=
 			</data>
 		</dict>
 		<key>Modules/AppticsHeatmap.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -128,28 +128,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ySdQ88FC0/oOyrv1p7BYm9NOuJN6/SqxiKQTdNjADD0=
+			UL/I1UwTZmqt7t/t/LiI32pjxHhwKAwY8pu+Dr6/Nd4=
 			</data>
 		</dict>
 		<key>Modules/AppticsHeatmap.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			W7jbm2xg3ZC+l5RDhh4AZMRiwrCsehSmpDlXE8XHR4w=
+			pyHJPC5yDonjns5fdCcDSkwSKQWX7EVTjXvgG2WQxkI=
 			</data>
 		</dict>
 		<key>Modules/AppticsHeatmap.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			CTO9HFRxNjGiZkCWqzTas4q0g/kmyb5NsX+kVt3TRao=
+			HAgn2Wo89aFCiY/01iWzaSbO1Q8lLlw78jWwCO6CQ9M=
 			</data>
 		</dict>
 		<key>Modules/AppticsHeatmap.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VtteK5P0oeApv5JQTgrY9cM7znw+nX0jMXEfeZjgxDA=
+			k/TxooUCaBxidj90OKBvuc1Dfj1fh145Y/HWTf4URHo=
 			</data>
 		</dict>
 		<key>Modules/AppticsHeatmap.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -163,14 +163,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VtteK5P0oeApv5JQTgrY9cM7znw+nX0jMXEfeZjgxDA=
+			k/TxooUCaBxidj90OKBvuc1Dfj1fh145Y/HWTf4URHo=
 			</data>
 		</dict>
 		<key>Modules/AppticsHeatmap.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3K8OXEq4FTQ3JPIKqZsE/n0h1rJzLU6B6UEbbWka6uE=
+			lqwu+0gLeru9w5t8h3xJoCkb1SjDEz7dPPjXruQsYnY=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

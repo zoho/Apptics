@@ -23,7 +23,7 @@
 		</data>
 		<key>AppticsResources_watchOS.bundle/_CodeSignature/CodeDirectory</key>
 		<data>
-		wGem3WjUkwznt2l6GhM5Z7/ZNYw=
+		t3q6I8Q32lqM3wQt9CTiH3rbgco=
 		</data>
 		<key>AppticsResources_watchOS.bundle/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -31,7 +31,7 @@
 		</data>
 		<key>AppticsResources_watchOS.bundle/_CodeSignature/CodeResources</key>
 		<data>
-		TTSrPQL5wRcP9mR2SH2RF6m2lDg=
+		TnJHCcnZ/sYJ2S6OJviQ5idCD1w=
 		</data>
 		<key>AppticsResources_watchOS.bundle/_CodeSignature/CodeSignature</key>
 		<data>
@@ -228,7 +228,7 @@
 		</dict>
 		<key>AppticsResources_watchOS.bundle/sdkProp_info.plist</key>
 		<data>
-		YedFHc53cPRdmk6AWXlP73UX5Qk=
+		YmaNKfrj5FcjTV4d2QeJFB/3kbI=
 		</data>
 		<key>AppticsResources_watchOS.bundle/sv.lproj/ZAnalyticsLocalizable.strings</key>
 		<dict>
@@ -461,15 +461,15 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		DlNs09fMl5IHeq5p6aJkH+xMjv8=
+		dUvh4dSdh30Cr4xN1xB1/PNE8G0=
 		</data>
 		<key>Modules/Apptics.swiftmodule/arm64-apple-watchos-simulator.abi.json</key>
 		<data>
-		5CuqqDEmUZR6D2XBaDg8LlW3buE=
+		DZ0093RF2f9qnqETGVJztpdR2IQ=
 		</data>
 		<key>Modules/Apptics.swiftmodule/arm64-apple-watchos-simulator.private.swiftinterface</key>
 		<data>
-		sCLP8EG38Zee69qKbybBmPk1A7k=
+		Cge4yuCjBreAQFfKtpWOB4pPv0E=
 		</data>
 		<key>Modules/Apptics.swiftmodule/arm64-apple-watchos-simulator.swiftdoc</key>
 		<data>
@@ -477,19 +477,19 @@
 		</data>
 		<key>Modules/Apptics.swiftmodule/arm64-apple-watchos-simulator.swiftinterface</key>
 		<data>
-		sCLP8EG38Zee69qKbybBmPk1A7k=
+		Cge4yuCjBreAQFfKtpWOB4pPv0E=
 		</data>
 		<key>Modules/Apptics.swiftmodule/arm64-apple-watchos-simulator.swiftmodule</key>
 		<data>
-		yBe62FukE8QB2r5lM+921xeP1L8=
+		8a1cLtQfn+mmCZXWqbxqo0AriXw=
 		</data>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-watchos-simulator.abi.json</key>
 		<data>
-		5CuqqDEmUZR6D2XBaDg8LlW3buE=
+		DZ0093RF2f9qnqETGVJztpdR2IQ=
 		</data>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-watchos-simulator.private.swiftinterface</key>
 		<data>
-		JB1alXTUmiS/VTKAB9t76L/vxp4=
+		uIEjLNk6DmxLK3lH/OBH44sydII=
 		</data>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-watchos-simulator.swiftdoc</key>
 		<data>
@@ -497,11 +497,11 @@
 		</data>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-watchos-simulator.swiftinterface</key>
 		<data>
-		JB1alXTUmiS/VTKAB9t76L/vxp4=
+		uIEjLNk6DmxLK3lH/OBH44sydII=
 		</data>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-watchos-simulator.swiftmodule</key>
 		<data>
-		JdMADM4i2Bzr2skgTTfVcctewL0=
+		weA1lxo/PIPp8q4vUaNanTP52ts=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -541,7 +541,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YZ6Qt1P/8HzFnTSoawSf9Bdhl61z8gPGbAp7athb8vo=
+			xIG8iTtIlVCqLuYH1asJg8Tw8YtHE+vI+xTTQMj8KGw=
 			</data>
 		</dict>
 		<key>AppticsResources_watchOS.bundle/_CodeSignature/CodeRequirements</key>
@@ -555,7 +555,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			5OMY4gEKIPQiwqiKj1nvUpKClCIYCmoneCnmgkYonbo=
+			emRNK2Lf9jzm6SN0uLZo3zlymhT0rhb1K3oVoJAXmqo=
 			</data>
 		</dict>
 		<key>AppticsResources_watchOS.bundle/_CodeSignature/CodeSignature</key>
@@ -758,7 +758,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Po7h60rCg1CuE+oGROHzqB2JAWUdywEdOq6LwYdwrOQ=
+			7Md9HJ9WIY2Wzju+tLOYdMU0x7DCfQYnmxgRsF9kBA4=
 			</data>
 		</dict>
 		<key>AppticsResources_watchOS.bundle/sv.lproj/ZAnalyticsLocalizable.strings</key>
@@ -1132,14 +1132,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KPiOLafEtfSgfWb+NZI6ViN5fIwM+br7uXuClG0BtBg=
+			u+WbR4C/SzCVsVRzGnSPDb+jzQZsn2xDyXZeOLByuXY=
 			</data>
 		</dict>
 		<key>Modules/Apptics.swiftmodule/arm64-apple-watchos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xpUVzAQBxCGhyoA9k/ehhPxDCP3iIWkspPOateHJ5UM=
+			VtmbukrnIwkdhhPhxSDmQZM9Gfc7VdXqhX0F3ptW2bU=
 			</data>
 		</dict>
 		<key>Modules/Apptics.swiftmodule/arm64-apple-watchos-simulator.swiftdoc</key>
@@ -1153,28 +1153,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xpUVzAQBxCGhyoA9k/ehhPxDCP3iIWkspPOateHJ5UM=
+			VtmbukrnIwkdhhPhxSDmQZM9Gfc7VdXqhX0F3ptW2bU=
 			</data>
 		</dict>
 		<key>Modules/Apptics.swiftmodule/arm64-apple-watchos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			7IOyj43JN8jLvdA8KV2WvnWE5cJgWUfG/sE5j7Vwddg=
+			hR/B0sSgfr3PNNtR0AIUAJboNpIGcSw1jqrZD18bD8Q=
 			</data>
 		</dict>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-watchos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KPiOLafEtfSgfWb+NZI6ViN5fIwM+br7uXuClG0BtBg=
+			u+WbR4C/SzCVsVRzGnSPDb+jzQZsn2xDyXZeOLByuXY=
 			</data>
 		</dict>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-watchos-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tA2qDnqUhyvVzfDTJ31JVBl5aW+oZAFTCA4c07PBerw=
+			1a3BLTTJ6muGa1qCyiZqG4iGJ+1qwRNlqU92REVVcPk=
 			</data>
 		</dict>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-watchos-simulator.swiftdoc</key>
@@ -1188,14 +1188,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			tA2qDnqUhyvVzfDTJ31JVBl5aW+oZAFTCA4c07PBerw=
+			1a3BLTTJ6muGa1qCyiZqG4iGJ+1qwRNlqU92REVVcPk=
 			</data>
 		</dict>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-watchos-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			h4+O7wA4OCvlSg31EhXk+buGJXXBDzwRe/bRoobyC3o=
+			dC4KXPOdWqY7MkVQQh5/pP6hIUB+MckKQA4PxWFcWgw=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
