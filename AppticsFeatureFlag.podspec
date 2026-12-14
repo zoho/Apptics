@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
 spec.name             = "AppticsFeatureFlag"
-spec.version          = "4.0.10004"
+spec.version          = "4.0.100010"
 spec.summary          = "Apptics Feature Flags for Apple platforms"
 spec.license          = { :type => "Proprietary", :text => <<-LICENSE
 Copyright (c) 2025 Zoho Corporation Private Limited
