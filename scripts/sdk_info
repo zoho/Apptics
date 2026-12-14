@@ -1,5 +1,5 @@
 #!/bin/bash
-#app version : 4.0.10009
+#app version : 4.0.100010
 EVENTS_TRACKING_ID=175
 API_TRACKING_ID=175
 IOS_SDK_ID=6042

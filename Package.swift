@@ -1,6 +1,6 @@
 // swift-tools-version:5.6
  import PackageDescription
- let version = "4.0.10009"
+ let version = "4.0.100010"
  let package = Package(
      name: "Apptics",
      defaultLocalization: "en",
@@ -22,6 +22,10 @@
          .library(
              name: "AppticsRemoteConfig",
              targets: ["AppticsRemoteConfig"]
+         ),
+         .library(
+             name: "AppticsFeatureFlag",
+             targets: ["AppticsFeatureFlag"]
          ),
          .library(
              name: "AppticsApiTracker",
@@ -120,6 +124,10 @@
          .binaryTarget(
              name: "AppticsRemoteConfig",
              path: "AppticsRemoteConfig.xcframework"
+         ),
+         .binaryTarget(
+             name: "AppticsFeatureFlag",
+             path: "AppticsFeatureFlag.xcframework"
          ),
          .binaryTarget(
              name: "AppticsApiTracker",
