@@ -1,6 +1,6 @@
 // swift-tools-version:5.6
  import PackageDescription
- let version = "4.0.100010"
+ let version = "4.0.100011"
  let package = Package(
      name: "Apptics",
      defaultLocalization: "en",
