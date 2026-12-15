@@ -58,6 +58,13 @@ typedef void (^ apiRequestFailureBlock)(NSURLResponse *response, NSError *error)
 /// getTokenWithSuccess: refreshes with it, as the spec asks, instead of resetting with the UUID.
 - (void) markTokenExpired;
 
+/// Seconds left of the pause after a fetch gave up on a server error; 0 when a new fetch may start. The request
+/// queue waits this long instead of counting each "no token" during the pause as a failed attempt.
+- (NSTimeInterval) fetchCooldownRemaining;
+
+/// The device id registered on this server (its device record in the keychain), nil when there is none.
++ (nullable NSString *)registeredDeviceIdForBaseURL:(NSString *)baseURL;
+
 /// Resets internal state (retryCount, operationInProgress, successblocks)
 /// for a clean start during DC switch. Call on all 3 singletons before
 /// starting the registerDevice flow on the new DC.

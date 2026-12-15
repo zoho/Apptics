@@ -25,7 +25,7 @@ spec.author = { 'Apptics' => 'apptics-support@zohocorp.com' }
 spec.source = { :http => "https://github.com/zoho/Apptics/releases/download/#{spec.version}/AppticsRemoteConfig.zip" }
 # spec.source = { :git => "https://github.com/zoho/Apptics.git", :tag=>"#{spec.version}"}
 
-spec.ios.deployment_target = '15.0'
+spec.ios.deployment_target = '13.0'
 spec.tvos.deployment_target = '15.0'
 spec.osx.deployment_target = '12.0'
 spec.watchos.deployment_target = '9.0'

@@ -10,7 +10,6 @@ mkdir -p AppticsFeedbackKitmacOSSwift/4.0.100011/
 mkdir -p AppticsInAppUpdate/4.0.100011/
 mkdir -p AppticsRateUs/4.0.100011/
 mkdir -p AppticsRemoteConfig/4.0.100011/
-mkdir -p AppticsFeatureFlag/4.0.100011/
 mkdir -p AppticsPrivacyShield/4.0.100011/
 mkdir -p AppticsMessaging/4.0.100011/
 mkdir -p AppticsNotificationServiceExtension/4.0.100011/
@@ -31,7 +30,6 @@ cp AppticsFeedbackKitmacOSSwift.podspec AppticsFeedbackKitmacOSSwift/4.0.100011/
 cp AppticsInAppUpdate.podspec AppticsInAppUpdate/4.0.100011/
 cp AppticsRateUs.podspec AppticsRateUs/4.0.100011/
 cp AppticsRemoteConfig.podspec AppticsRemoteConfig/4.0.100011/
-cp AppticsFeatureFlag.podspec AppticsFeatureFlag/4.0.100011/
 cp AppticsPrivacyShield.podspec AppticsPrivacyShield/4.0.100011/
 cp AppticsMessaging.podspec AppticsMessaging/4.0.100011/
 cp AppticsNotificationServiceExtension.podspec AppticsNotificationServiceExtension/4.0.100011/

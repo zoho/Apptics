@@ -24,7 +24,7 @@ spec.homepage         = "https://github.com/zoho/Apptics"
 spec.author = { 'Apptics' => 'apptics-support@zohocorp.com' }
 spec.source = { :http => "https://github.com/zoho/Apptics/releases/download/#{spec.version}/AppticsHeatmap.zip" }
 
-spec.ios.deployment_target = '15.0'
+spec.ios.deployment_target = '13.0'
 spec.swift_version = '5.0'
 
 spec.default_subspecs = 'AppticsHeatmap'

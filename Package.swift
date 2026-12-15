@@ -24,10 +24,6 @@
              targets: ["AppticsRemoteConfig"]
          ),
          .library(
-             name: "AppticsFeatureFlag",
-             targets: ["AppticsFeatureFlag"]
-         ),
-         .library(
              name: "AppticsApiTracker",
              targets: ["AppticsApiTracker"]
          ),
@@ -124,10 +120,6 @@
          .binaryTarget(
              name: "AppticsRemoteConfig",
              path: "AppticsRemoteConfig.xcframework"
-         ),
-         .binaryTarget(
-             name: "AppticsFeatureFlag",
-             path: "AppticsFeatureFlag.xcframework"
          ),
          .binaryTarget(
              name: "AppticsApiTracker",

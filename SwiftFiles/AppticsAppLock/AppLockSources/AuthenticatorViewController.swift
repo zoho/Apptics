@@ -100,51 +100,33 @@ class AuthenticatorViewController: UIViewController {
         }
         
         self.configureUI()
-
-        // Every lock screen (one per window scene) closes when any of them unlocks.
-        NotificationCenter.default.addObserver(
-            self,
-            selector: #selector(handleUnlocked),
-            name: .appDidUnlock,
-            object: nil
-        )
-        // The prompt belongs in the window the user is looking at: when this lock screen's scene becomes active
-        // (the user taps or opens that iPad window), it may ask for authentication.
-        NotificationCenter.default.addObserver(
-            self,
-            selector: #selector(sceneDidActivate(_:)),
-            name: UIScene.didActivateNotification,
-            object: nil
-        )
+        
+        if !isPrimaryPrompt {
+            // secondary VC just waits for unlock
+            NotificationCenter.default.addObserver(
+                self,
+                selector: #selector(handleUnlocked),
+                name: .appDidUnlock,
+                object: nil
+            )
+        }
     }
-
+    
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
-        promptIfActive()
-    }
 
-    @objc private func sceneDidActivate(_ notification: Notification) {
-        guard let scene = notification.object as? UIWindowScene, scene === view.window?.windowScene else { return }
-        promptIfActive()
-    }
-
-    /// Asks for authentication once per lock, from the first lock screen whose scene is active. The system prompt
-    /// needs an active scene, so a lock screen in a background or inactive window waits for its scene to activate.
-    /// After a cancel, the user taps a lock screen to try again (touchesEnded), so a cancel never re-prompts by itself.
-    private func promptIfActive() {
-        let lock = AppticsLock.shared
-        guard let scene = view.window?.windowScene, scene.activationState == .foregroundActive else { return }
-        guard !lock.hasAutoPrompted, !lock.isValidating else { return }
-        lock.hasAutoPrompted = true
-
-        if Authenticator().canAuthenticate() {
-            self.showauthenticator()
-        } else if lock.config.shouldAllowIfPasscodeTurnedoff {
-            AuthenticatorKeychain().save(asString: "false")
-            lock.removeEntryAuthenticator()
-        } else {
-            showsetupTouchID()
+        if isPrimaryPrompt {
+            if Authenticator().canAuthenticate() {
+                self.showauthenticator()
+            } else if AppticsLock.shared.config.shouldAllowIfPasscodeTurnedoff {
+                AuthenticatorKeychain().save(asString: "false")
+                AppticsLock.shared.removeEntryAuthenticator()
+            } else {
+                showsetupTouchID()
+            }
         }
+        // Note: the `.appDidUnlock` observer for secondary prompts is registered once in
+        // viewDidLoad — do not re-add it here (viewDidAppear can fire multiple times).
     }
 
     deinit {
@@ -217,8 +199,7 @@ class AuthenticatorViewController: UIViewController {
     
     
     override func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent?) {
-        // One system prompt at a time across all windows.
-        if shoulPrompt && !AppticsLock.shared.isValidating {
+        if shoulPrompt{
             self.showauthenticator()
             shoulPrompt = false
         }
@@ -249,9 +230,8 @@ class AuthenticatorViewController: UIViewController {
     }
     
     @objc private func handleUnlocked() {
-        // The lock windows are hidden by removeEntryAuthenticator; close anything this screen presented
-        // (the "set up Face ID" alert).
-        self.presentedViewController?.dismiss(animated: true, completion: nil)
+        // secondary VC dismisses itself when unlock happens
+        self.dismiss(animated: true, completion: nil)
     }
     
     func showsetupTouchID() {

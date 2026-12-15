@@ -65,7 +65,6 @@ typedef NS_ENUM(NSInteger, JURLPath)
   JURLPathUnRegisterUserWithOrg,
   JURLPathUpdateDevicePreference,
   JURLPathGetSDKConfig,
-  JURLPathFeatureFlagEvaluate,
   JURLPathDefault
 };
 
