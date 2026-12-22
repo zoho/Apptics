@@ -3,11 +3,11 @@
 <plist version="1.0">
 <dict>
 	<key>AppVersion</key>
-	<string>4.0.100011</string>
+	<string>4.0.100012</string>
 	<key>IOS_SDK_ID</key>
-	<string>6051</string>
+	<string>6055</string>
 	<key>MACOS_SDK_ID</key>
-	<string>6052</string>
+	<string>6057</string>
 	<key>TVOS_SDK_ID</key>
 	<string>5952</string>
 	<key>WATCHOS_SDK_ID</key>

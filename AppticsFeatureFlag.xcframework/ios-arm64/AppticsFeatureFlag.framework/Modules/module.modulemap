@@ -1,6 +1,0 @@
-framework module AppticsFeatureFlag {
-  umbrella header "AppticsFeatureFlag.h"
-  export *
-
-  module * { export * }
-}
