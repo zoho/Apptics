@@ -18,10 +18,7 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic) double activeDurationSinceLaunch;
 @property (nonatomic) double backgroundDurationSinceLaunch;
 @property (nonatomic) int sessionsSinceLaunch;
-/// YES from the moment a crash diagnostic is processed until the next launch starts (reset in
-/// -[APCrashReporter beginLaunchAppState]).
 @property (nonatomic) BOOL crashedLastLaunch;
-/// Deprecated: no longer set (always NO). Kept so the header and the persisted AppState.dat stay compatible.
 @property (nonatomic) BOOL crashedThisLaunch;
 @property (nonatomic) double appStateTransitionTime;
 @property (nonatomic) BOOL applicationIsActive;

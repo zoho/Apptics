@@ -23,7 +23,7 @@
 		</data>
 		<key>AppticsResources_watchOS.bundle/_CodeSignature/CodeDirectory</key>
 		<data>
-		QmKLeyKFJY9CfPziFAnRYrnfbZQ=
+		BfPABTYq3ufsUkHoikVAqg4jqCs=
 		</data>
 		<key>AppticsResources_watchOS.bundle/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -31,7 +31,7 @@
 		</data>
 		<key>AppticsResources_watchOS.bundle/_CodeSignature/CodeResources</key>
 		<data>
-		JjOqsk87w2WdDITF3HOSdI6mD38=
+		KIOb2NGdfnnFtAyf6LdumeyPVNE=
 		</data>
 		<key>AppticsResources_watchOS.bundle/_CodeSignature/CodeSignature</key>
 		<data>
@@ -228,7 +228,7 @@
 		</dict>
 		<key>AppticsResources_watchOS.bundle/sdkProp_info.plist</key>
 		<data>
-		fP7jl9hgBccQ8EQVSEt2b1qT5SE=
+		Nk+f3rZRUid/gM0G4M0mS+9NOgE=
 		</data>
 		<key>AppticsResources_watchOS.bundle/sv.lproj/ZAnalyticsLocalizable.strings</key>
 		<dict>
@@ -293,7 +293,7 @@
 		</data>
 		<key>Headers/APDBManager.h</key>
 		<data>
-		5HZuUf+Ze7bW96cxPxJzjrq10iA=
+		T8ZTHFtLDm6EtBD7Ivk4WjqA7yw=
 		</data>
 		<key>Headers/APEventsEnum.h</key>
 		<data>
@@ -341,7 +341,7 @@
 		</data>
 		<key>Headers/AppticsConfig.h</key>
 		<data>
-		3viY3GZAucfiGme2+UUIPTuwJl8=
+		/fEcZKgGeqaOtZBblyQI05X97no=
 		</data>
 		<key>Headers/MultipleDC.h</key>
 		<data>
@@ -385,7 +385,7 @@
 		</data>
 		<key>Headers/ZAEnums.h</key>
 		<data>
-		RWkCUe6TODMyyNCnBLAm3odPoSE=
+		JXbYHKF1kcBlblDJlA7ktWQS8EE=
 		</data>
 		<key>Headers/ZAEvent.h</key>
 		<data>
@@ -421,7 +421,7 @@
 		</data>
 		<key>Headers/ZANetworking.h</key>
 		<data>
-		gt3TtOfcJFOzhfcqCRVx2ri/HvE=
+		0K0Y3UQCgLiCvDnhJWvUKa8r23M=
 		</data>
 		<key>Headers/ZANonFatalsUploadOperation.h</key>
 		<data>
@@ -433,11 +433,11 @@
 		</data>
 		<key>Headers/ZAPIIManager.h</key>
 		<data>
-		vDny9lmG02kiWuJvcHogqlgELOo=
+		qAUDs5MeimgZ2WzN89YcyD6tyIY=
 		</data>
 		<key>Headers/ZAPIManager.h</key>
 		<data>
-		JQJVLNxWysDgrKv6QfaP8WjnNpQ=
+		6W6I5py4tSIukqplwBg/c4Va3UE=
 		</data>
 		<key>Headers/ZAPrivate.h</key>
 		<data>
@@ -461,11 +461,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		UTp6Fr36CzUtqmZEVNUj37qIeTQ=
+		z+QqaNzAgkz+uF30xVin3xkduq0=
 		</data>
 		<key>Modules/Apptics.swiftmodule/arm64-apple-watchos-simulator.abi.json</key>
 		<data>
-		/txgyGHS5HxXFjITiAIx2U8bTTs=
+		3sM05v8N9JB4VflMIld9DO+6pjw=
 		</data>
 		<key>Modules/Apptics.swiftmodule/arm64-apple-watchos-simulator.private.swiftinterface</key>
 		<data>
@@ -481,11 +481,11 @@
 		</data>
 		<key>Modules/Apptics.swiftmodule/arm64-apple-watchos-simulator.swiftmodule</key>
 		<data>
-		ky1PGM5mbn5BhsXYXelt/4EtfBc=
+		CaodABTU5YphITwVcipxFqYiMhI=
 		</data>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-watchos-simulator.abi.json</key>
 		<data>
-		/txgyGHS5HxXFjITiAIx2U8bTTs=
+		3sM05v8N9JB4VflMIld9DO+6pjw=
 		</data>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-watchos-simulator.private.swiftinterface</key>
 		<data>
@@ -501,7 +501,7 @@
 		</data>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-watchos-simulator.swiftmodule</key>
 		<data>
-		HmqyhudsEiUpCgpAB947x9DtHtQ=
+		LamwubuVU0MY746s5F4b3Bn9xnU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -541,7 +541,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			iVmaPyXA3Mi/HDCmUHcLrdMe8Juj0OaSyw3E2DtdpxQ=
+			sjxZ5mHAL704E4vdw5leICLAAO3raaJ0dWKUxqFnVto=
 			</data>
 		</dict>
 		<key>AppticsResources_watchOS.bundle/_CodeSignature/CodeRequirements</key>
@@ -555,7 +555,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			IQ66ocUPemHRN3/3ZYhE3nX5rLVbS3m24yfbjWf4eTc=
+			kmvZLFzeRNk5/OX8AcjCOtC2vMhwWsfv57BRT29UBsY=
 			</data>
 		</dict>
 		<key>AppticsResources_watchOS.bundle/_CodeSignature/CodeSignature</key>
@@ -758,7 +758,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			M4cg6zBJ2yhwkILjCfrqNSFUFkiErzre+lIKW+Th/hw=
+			22gvnjQZymp0SN+/Y9iv0ZqMDcm/IgeQLtnxCkBQbF8=
 			</data>
 		</dict>
 		<key>AppticsResources_watchOS.bundle/sv.lproj/ZAnalyticsLocalizable.strings</key>
@@ -838,7 +838,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			eaJ611XnMAhOYcR2pIWWqTV8KmrQQ1dSWp0EOJghsGU=
+			0eZFq6rIWjMXadysSxOpsGMhAA+Ixt2RGzp68fuFJCc=
 			</data>
 		</dict>
 		<key>Headers/APEventsEnum.h</key>
@@ -922,7 +922,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fwUce99MH964WyHDrPxVETZpQDyS9v8rwHMFr6PTEvs=
+			WbEdDqaKIFaNpb3j+Rjlfuxz2Nor2IIFai3aCF6Vllk=
 			</data>
 		</dict>
 		<key>Headers/MultipleDC.h</key>
@@ -999,7 +999,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			i3ONc1yTG/BO0xIyNHVCui7N2bO1D96n7eAgks2hxNM=
+			noYFx5oBzfq9sEM5BvuuhNH0JZuXhqpaXD8W7H5qxH0=
 			</data>
 		</dict>
 		<key>Headers/ZAEvent.h</key>
@@ -1062,7 +1062,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			At5vf/ZI+Dvov1vXeLzOgiaWip+V1ePE0ifL/MVHzrc=
+			xzW0zEUu3zxRYwEOgNiUvB/rajrphoreVCj114lMUOo=
 			</data>
 		</dict>
 		<key>Headers/ZANonFatalsUploadOperation.h</key>
@@ -1083,14 +1083,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GK5WTzqW1BXGgXy4D+5iHuHF6Wwv8o653K4MAHdCAQ4=
+			pcZAmHvoPdIxNZdYeokbb6aibnIediE4axb+HuOvhNU=
 			</data>
 		</dict>
 		<key>Headers/ZAPIManager.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KqEp6UApEVroyqaXDh96SWLZby5Qjp2e3qjI3yRQcRo=
+			k4xofTessotbdbdx0M1IAYM8UYZq+eyeSbf0g5FNrOs=
 			</data>
 		</dict>
 		<key>Headers/ZAPrivate.h</key>
@@ -1132,7 +1132,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0Y2CCgPBj4ngTDPnEsi9Q+sNBURvqFToec1J0bV83YA=
+			I1sGKhXadfbQG1M6OmG0HSqxMO9Pc+Hgur1P5T0tT04=
 			</data>
 		</dict>
 		<key>Modules/Apptics.swiftmodule/arm64-apple-watchos-simulator.private.swiftinterface</key>
@@ -1160,14 +1160,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			e4axr6dgGpAihkGP+kCwPz2coo6iB7Ok3FV4PZVXlw4=
+			9LV/zJPGmfhn/FW43w9xxAwhwNQ6iH2NwB2fiK5SHPU=
 			</data>
 		</dict>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-watchos-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0Y2CCgPBj4ngTDPnEsi9Q+sNBURvqFToec1J0bV83YA=
+			I1sGKhXadfbQG1M6OmG0HSqxMO9Pc+Hgur1P5T0tT04=
 			</data>
 		</dict>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-watchos-simulator.private.swiftinterface</key>
@@ -1195,7 +1195,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zdABrKNAVq+GaBb/gxZIRiKVPJk3uyPYiqi6HYl+YVE=
+			zoDorF6iK2mlTkicEKTOKdv5Lb0Ly8Qja23LrRSxd/0=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

@@ -23,7 +23,7 @@
 		</data>
 		<key>AppticsResources.bundle/Info.plist</key>
 		<data>
-		Xi9mH8RlaYMJgH8kMIuNDPLZySI=
+		y3edDDDl68DU11Q77QZc+TQkv88=
 		</data>
 		<key>AppticsResources.bundle/ZAAppUpdateAlert.nib</key>
 		<data>
@@ -59,7 +59,7 @@
 		</data>
 		<key>AppticsResources.bundle/_CodeSignature/CodeDirectory</key>
 		<data>
-		jJoj3GtVwJzAvKrguuxj6YC8wJU=
+		QOqiG1a2onwKHh+ah85A/lEgUFc=
 		</data>
 		<key>AppticsResources.bundle/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -67,7 +67,7 @@
 		</data>
 		<key>AppticsResources.bundle/_CodeSignature/CodeResources</key>
 		<data>
-		/y5/UbatEyezjS9GnuYBBawCs74=
+		8siAJierCniLxa5O2RBmeTgJdAI=
 		</data>
 		<key>AppticsResources.bundle/_CodeSignature/CodeSignature</key>
 		<data>
@@ -504,7 +504,7 @@
 		</dict>
 		<key>AppticsResources.bundle/sdkProp_info.plist</key>
 		<data>
-		wkhOo+npbe7Sbf7t6nlbj+8a/4w=
+		HeS1GpOu5pi5R4+7fgcy1h1AD2g=
 		</data>
 		<key>AppticsResources.bundle/sl.lproj/ZAnalyticsLocalizable.strings</key>
 		<dict>
@@ -680,7 +680,7 @@
 		</data>
 		<key>Headers/APDBManager.h</key>
 		<data>
-		5HZuUf+Ze7bW96cxPxJzjrq10iA=
+		T8ZTHFtLDm6EtBD7Ivk4WjqA7yw=
 		</data>
 		<key>Headers/APDetectionRule.h</key>
 		<data>
@@ -780,7 +780,7 @@
 		</data>
 		<key>Headers/AppticsConfig.h</key>
 		<data>
-		3viY3GZAucfiGme2+UUIPTuwJl8=
+		/fEcZKgGeqaOtZBblyQI05X97no=
 		</data>
 		<key>Headers/MultipleDC.h</key>
 		<data>
@@ -836,7 +836,7 @@
 		</data>
 		<key>Headers/ZAEnums.h</key>
 		<data>
-		RWkCUe6TODMyyNCnBLAm3odPoSE=
+		JXbYHKF1kcBlblDJlA7ktWQS8EE=
 		</data>
 		<key>Headers/ZAEvent.h</key>
 		<data>
@@ -876,7 +876,7 @@
 		</data>
 		<key>Headers/ZANetworking.h</key>
 		<data>
-		gt3TtOfcJFOzhfcqCRVx2ri/HvE=
+		0K0Y3UQCgLiCvDnhJWvUKa8r23M=
 		</data>
 		<key>Headers/ZANonFatalsUploadOperation.h</key>
 		<data>
@@ -888,11 +888,11 @@
 		</data>
 		<key>Headers/ZAPIIManager.h</key>
 		<data>
-		vDny9lmG02kiWuJvcHogqlgELOo=
+		qAUDs5MeimgZ2WzN89YcyD6tyIY=
 		</data>
 		<key>Headers/ZAPIManager.h</key>
 		<data>
-		JQJVLNxWysDgrKv6QfaP8WjnNpQ=
+		6W6I5py4tSIukqplwBg/c4Va3UE=
 		</data>
 		<key>Headers/ZAPrivate.h</key>
 		<data>
@@ -928,11 +928,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		mZHIdaSOY4iOBC++jM/bR5w4OwQ=
+		SuLmkQ45N/7BHrcyAX8Sf+hfdYs=
 		</data>
 		<key>Modules/Apptics.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		/txgyGHS5HxXFjITiAIx2U8bTTs=
+		3sM05v8N9JB4VflMIld9DO+6pjw=
 		</data>
 		<key>Modules/Apptics.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -948,11 +948,11 @@
 		</data>
 		<key>Modules/Apptics.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		aD+uSDqp5fTjfULTL33ObHPz0hM=
+		FKeFW3GMvGAfMi/vy/MbFVBhkAw=
 		</data>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		/txgyGHS5HxXFjITiAIx2U8bTTs=
+		3sM05v8N9JB4VflMIld9DO+6pjw=
 		</data>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -968,7 +968,7 @@
 		</data>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		VddXeuUsuRAa6nlydnmT898CD/c=
+		5k8l94jj2stV0Wx9hN5HjNF59dw=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -1008,7 +1008,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3zeVVmeNHHqsqZBekM4TTONr9CTJd63L/+nhdl5GakM=
+			DhVPkoPVbNZVSWjPVHjnjh4ZTy0PBfBw93iB8w/aAco=
 			</data>
 		</dict>
 		<key>AppticsResources.bundle/ZAAppUpdateAlert.nib</key>
@@ -1071,7 +1071,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GBATGmxR4ef+OgNOaMZ4sSNw7J2gf1ErZo6Ds93752k=
+			63qjVMK4udQGWFI6Y4ucBLpqkbdJrwBNN0u3mlGAKAk=
 			</data>
 		</dict>
 		<key>AppticsResources.bundle/_CodeSignature/CodeRequirements</key>
@@ -1085,7 +1085,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			M2Cuv303NjfwrBey5QtY1D8eGBkJq2QoeKFqnMw9ha8=
+			PVAp3WShyT22chyc04rjMaiWOtj+RKuaKsWU8wRRDnc=
 			</data>
 		</dict>
 		<key>AppticsResources.bundle/_CodeSignature/CodeSignature</key>
@@ -1546,7 +1546,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			CPuIQujMTE3qXzVGkr/NWllfC8KvEN7KbjgXuuJkCS4=
+			hbvcHI5x+fg7ngSS+OYPpaI5nVsjbnRa5TAVGIB2L04=
 			</data>
 		</dict>
 		<key>AppticsResources.bundle/sl.lproj/ZAnalyticsLocalizable.strings</key>
@@ -1773,7 +1773,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			eaJ611XnMAhOYcR2pIWWqTV8KmrQQ1dSWp0EOJghsGU=
+			0eZFq6rIWjMXadysSxOpsGMhAA+Ixt2RGzp68fuFJCc=
 			</data>
 		</dict>
 		<key>Headers/APDetectionRule.h</key>
@@ -1948,7 +1948,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fwUce99MH964WyHDrPxVETZpQDyS9v8rwHMFr6PTEvs=
+			WbEdDqaKIFaNpb3j+Rjlfuxz2Nor2IIFai3aCF6Vllk=
 			</data>
 		</dict>
 		<key>Headers/MultipleDC.h</key>
@@ -2046,7 +2046,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			i3ONc1yTG/BO0xIyNHVCui7N2bO1D96n7eAgks2hxNM=
+			noYFx5oBzfq9sEM5BvuuhNH0JZuXhqpaXD8W7H5qxH0=
 			</data>
 		</dict>
 		<key>Headers/ZAEvent.h</key>
@@ -2116,7 +2116,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			At5vf/ZI+Dvov1vXeLzOgiaWip+V1ePE0ifL/MVHzrc=
+			xzW0zEUu3zxRYwEOgNiUvB/rajrphoreVCj114lMUOo=
 			</data>
 		</dict>
 		<key>Headers/ZANonFatalsUploadOperation.h</key>
@@ -2137,14 +2137,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GK5WTzqW1BXGgXy4D+5iHuHF6Wwv8o653K4MAHdCAQ4=
+			pcZAmHvoPdIxNZdYeokbb6aibnIediE4axb+HuOvhNU=
 			</data>
 		</dict>
 		<key>Headers/ZAPIManager.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KqEp6UApEVroyqaXDh96SWLZby5Qjp2e3qjI3yRQcRo=
+			k4xofTessotbdbdx0M1IAYM8UYZq+eyeSbf0g5FNrOs=
 			</data>
 		</dict>
 		<key>Headers/ZAPrivate.h</key>
@@ -2207,7 +2207,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0Y2CCgPBj4ngTDPnEsi9Q+sNBURvqFToec1J0bV83YA=
+			I1sGKhXadfbQG1M6OmG0HSqxMO9Pc+Hgur1P5T0tT04=
 			</data>
 		</dict>
 		<key>Modules/Apptics.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -2235,14 +2235,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nndNe3MOmM2timvaLTU00GTi9WoGzJS3cM/jtzWwyPE=
+			a3oEAufHluQ4lsfVkwpp0arx0Vna9JoY5Dm0FHTz2Kc=
 			</data>
 		</dict>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0Y2CCgPBj4ngTDPnEsi9Q+sNBURvqFToec1J0bV83YA=
+			I1sGKhXadfbQG1M6OmG0HSqxMO9Pc+Hgur1P5T0tT04=
 			</data>
 		</dict>
 		<key>Modules/Apptics.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -2270,7 +2270,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ArDZ5EGEe7K+2nx6MyBsj4ljgcoUIq1GTQcc3eowJ9c=
+			4tXzUUs4/7BPMty784EuPnlQTZOCSbXAXVmuX325bYs=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

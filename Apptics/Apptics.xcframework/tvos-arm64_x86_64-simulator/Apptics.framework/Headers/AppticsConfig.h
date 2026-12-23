@@ -70,6 +70,8 @@ typedef NS_ENUM(NSInteger, APFlushInterval) {
 @property (nonatomic) int  maxToleranceForShakeToFeedback API_UNAVAILABLE(macos, tvos, watchos);
 
 @property (nonatomic) bool enableRemoteConfig;
+/// Turns the AppticsFeatureFlag module on. Off by default; the server must also enable module 21 in getsdkconfig.
+@property (nonatomic) bool enableFeatureFlag;
 @property (nonatomic) bool enableRateUs API_UNAVAILABLE(macos, watchos);
 @property (nonatomic) bool sendDataOnMobileNetworkByDefault;
 

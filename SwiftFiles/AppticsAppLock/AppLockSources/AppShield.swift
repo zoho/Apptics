@@ -26,6 +26,9 @@ import UIKit
     /// is called repeatedly (e.g. once per scene in a multi-window app).
     private var didRegisterObservers = false
 
+    /// Set once the launch lock check has run (from didFinishLaunchingNotification or from initialize).
+    private var didRunLaunchCheck = false
+
     internal var locktintColor = { () -> UIColor in
         if #available(iOS 12.0, *) {
             if (UIScreen.main.traitCollection.userInterfaceStyle == .dark){
@@ -51,7 +54,15 @@ import UIKit
     var isValidating  = false
     
     public var isUnlocked: Bool = false
-    
+
+    /// True from the moment the lock is shown until the user unlocks. While it is set, every window scene that
+    /// connects or comes to the foreground gets the lock screen too (multi-window iPad, scenes iPadOS reconnects).
+    private(set) var isLockShowing = false
+
+    /// Only the first lock screen to become active asks for Face ID / Touch ID / passcode by itself in each lock
+    /// cycle; after the user cancels, they tap any lock screen to try again (no prompt loop).
+    internal var hasAutoPrompted = false
+
     private(set) var registeredWindows: [UIWindow] = []
     
     var authWindows: [UIWindow] = []
@@ -70,6 +81,13 @@ import UIKit
         if !didRegisterObservers {
             self.addObservers()
             didRegisterObservers = true
+            // Scene-based apps often call initialize from scene(_:willConnectTo:), after
+            // didFinishLaunchingNotification was posted, so the launch lock would never run. Run that check once
+            // ourselves if the notification did not arrive (when initialize runs in didFinishLaunching, the
+            // notification comes first and this does nothing).
+            DispatchQueue.main.async {
+                if !self.didRunLaunchCheck { self.didFinishLaunch() }
+            }
         }
 
         // One-time cleanup: older versions archived a full-screen screenshot under "view" in
@@ -252,6 +270,23 @@ extension AppticsLock {
             object: nil
         )
 
+        // A scene can come to the foreground on its own (another iPad window, Stage Manager, a scene iPadOS
+        // reconnects): give it the lock screen while the app is locked.
+        NotificationCenter.default.addObserver(
+            self,
+            selector: #selector(sceneWillEnterForeground(_:)),
+            name: UIScene.willEnterForegroundNotification,
+            object: nil
+        )
+
+        // When a scene becomes active and the app is not locked, clear the blur that its deactivation left.
+        NotificationCenter.default.addObserver(
+            self,
+            selector: #selector(sceneDidActivate(_:)),
+            name: UIScene.didActivateNotification,
+            object: nil
+        )
+
         // Prune windows belonging to a scene when it disconnects, so registeredWindows /
         // authWindows don't retain dead windows across scene connect/disconnect cycles.
         NotificationCenter.default.addObserver(
@@ -274,26 +309,43 @@ extension AppticsLock {
     }
 
     @objc private func sceneDidConnect(_ notification: Notification) {
-        guard isAuthenticatorEnabled else { return }
-        guard !isUnlocked else { return }   // ✅ skip if already unlocked
-
-        // get the scene
+        // At willConnect the scene has no windows of its own yet; the lock screen does not need them, it is a
+        // separate window on the scene.
         guard let scene = notification.object as? UIWindowScene else { return }
+        addLockScreenIfLocked(to: scene)
+    }
 
-        // Don't add a second auth overlay if this scene already has one (Fix #3).
+    @objc private func sceneWillEnterForeground(_ notification: Notification) {
+        guard let scene = notification.object as? UIWindowScene else { return }
+        addLockScreenIfLocked(to: scene)
+    }
+
+    @objc private func sceneDidActivate(_ notification: Notification) {
+        guard let scene = notification.object as? UIWindowScene else { return }
+        // While locked, the blur stays behind the lock screen until the user unlocks.
+        guard !isLockShowing else { return }
+        scene.windows.forEach { $0.viewWithTag(blurViewTag)?.removeFromSuperview() }
+    }
+
+    /// Adds the lock screen to `scene` when the app is locked and the scene does not have one yet.
+    private func addLockScreenIfLocked(to scene: UIWindowScene) {
+        guard isAuthenticatorEnabled, isLockShowing, !isUnlocked else { return }
+        addLockScreen(to: scene)
+    }
+
+    /// Puts a lock screen window above everything in `scene`, once per scene.
+    private func addLockScreen(to scene: UIWindowScene) {
+        guard scene.activationState != .unattached else { return }
+        // Drop overlays whose scene went away, then skip scenes that already have one.
+        authWindows.removeAll { $0.windowScene == nil }
         guard !authWindows.contains(where: { $0.windowScene === scene }) else { return }
 
-        for window in scene.windows {
-            if !authWindows.contains(where: { $0 === window }) {
-                let overlayWindow = UIWindow(windowScene: scene)
-                let authVC = AuthenticatorViewController()
-                authVC.isPrimaryPrompt = authWindows.isEmpty // only first window prompts
-                overlayWindow.rootViewController = authVC
-                overlayWindow.windowLevel = .alert + 1
-                overlayWindow.makeKeyAndVisible()
-                authWindows.append(overlayWindow)
-            }
-        }
+        let overlayWindow = UIWindow(windowScene: scene)
+        overlayWindow.rootViewController = AuthenticatorViewController()
+        overlayWindow.windowLevel = .alert + 1
+        overlayWindow.tag = 33
+        overlayWindow.makeKeyAndVisible()
+        authWindows.append(overlayWindow)
     }
 
     
@@ -340,7 +392,9 @@ extension AppticsLock {
     }
     
     @objc private func didFinishLaunch() {
-       
+        guard !didRunLaunchCheck else { return }
+        didRunLaunchCheck = true
+
         if isFirstLaunch{
             self.removePassCode()
             return
@@ -403,34 +457,30 @@ extension AppticsLock {
 
 extension AppticsLock {
     
+    /// Locks the app: every connected window scene gets a lock screen, whether or not the app registered its
+    /// window. Scenes that connect or come to the foreground later get one in `addLockScreenIfLocked(to:)`, so
+    /// this also works at launch (before any scene exists) and when iPadOS reconnects a scene.
     func showEntryAuthenticator() {
         guard isAuthenticatorEnabled else { return }
         guard !isUnlocked else { return }   // ✅ skip if already unlocked
 
-        shouldShowPasscode = false
-        removeEntryAuthenticator()
+        // Same end value as before (removeEntryAuthenticator always left it true), so the resign blur is unchanged.
+        shouldShowPasscode = true
+        // Already locked (e.g. the launch check and willEnterForeground both fire at cold launch): keep the lock
+        // screens and the prompt that is up, only cover scenes that have no lock screen yet.
+        if !isLockShowing {
+            removeEntryAuthenticator()
+            isLockShowing = true
+            hasAutoPrompted = false
+        }
 
-        var didSetPrompt = false
-
-        for baseWindow in registeredWindows {
-            if authWindows.contains(where: { $0.windowScene == baseWindow.windowScene }) {
-                continue
-            }
-            guard let scene = baseWindow.windowScene else { continue }
-
-            let overlayWindow = UIWindow(windowScene: scene)
-
-            let authVC = AuthenticatorViewController()
-            authVC.isPrimaryPrompt = !didSetPrompt   // first one gets prompt
-            overlayWindow.rootViewController = authVC
-
-            overlayWindow.windowLevel = .alert + 1
-            overlayWindow.tag = 33
-            overlayWindow.makeKeyAndVisible()
-
-            authWindows.append(overlayWindow)
-
-            didSetPrompt = true
+        var scenes = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
+        // Windows registered with register(window:) whose scene is not listed yet.
+        for scene in registeredWindows.compactMap({ $0.windowScene }) where !scenes.contains(where: { $0 === scene }) {
+            scenes.append(scene)
+        }
+        for scene in scenes {
+            addLockScreen(to: scene)
         }
     }
 
@@ -438,6 +488,7 @@ extension AppticsLock {
     func removeEntryAuthenticator() {
             guard isAuthenticatorEnabled else { return }
             shouldShowPasscode = true
+            isLockShowing = false
 
             for window in authWindows {
                 window.rootViewController = nil

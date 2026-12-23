@@ -94,13 +94,6 @@ NS_ASSUME_NONNULL_BEGIN
 
 - (void)setDBDirectory:(NSString*) aDirectory;
 - (void)closeDBConnection;
-/// Opens the connection again after closeDBConnection (macOS: on wake from sleep). Does nothing if it is open.
-- (void)openDatabase;
-/// While quitting: waits until the session end's data is archived (call after ending the session, before
-/// closeDBConnection; not on the DB queue).
-- (void)finishPendingWorkForTermination;
-/// Set by finishPendingWorkForTermination: temp-data results are delivered on the DB queue, not the main queue.
-@property (atomic, assign) BOOL deliverCompletionsOnDBQueue;
 
 - (bool)openTestDatabase;
 - (bool)createTestTable;

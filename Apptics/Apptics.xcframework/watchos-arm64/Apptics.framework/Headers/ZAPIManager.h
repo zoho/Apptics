@@ -79,6 +79,18 @@ NS_ASSUME_NONNULL_BEGIN
 /// getsdkconfig sent directly, without the request queue. Used by the queue's sender and when offline.
 - (void) sendSDKConfigWithSuccess:(void (^ _Nullable)(NSURLResponse *response, id responeObject))success failure:(void (^ _Nullable)(NSURLResponse *reponse, NSError *error))failure;
 
+/// featureflag/evaluate, sent directly (the AppticsFeatureFlag module schedules, rate-limits and retries it itself).
+/// `flagKeys` is comma-separated, nil for all flags.
+/// The featureflag/evaluate JWT payload: platformid and appversionid (required, nil is returned without them), then
+/// devicetypeid, osversionid, modelid as numbers and languagecode, each only when present.
++ (nullable NSDictionary *)featureFlagEvaluatePayloadWithPlatformId:(nullable id)platformId
+                                                       appVersionId:(nullable id)appVersionId
+                                                       deviceTypeId:(nullable id)deviceTypeId
+                                                        osVersionId:(nullable id)osVersionId
+                                                            modelId:(nullable id)modelId
+                                                       languageCode:(nullable NSString *)languageCode;
+- (void) sendFeatureFlagEvaluateWithKeys:(NSString* _Nullable) flagKeys success:(void (^ _Nullable)(NSURLResponse *response, id responeObject))success failure:(void (^ _Nullable)(NSURLResponse *reponse, NSError *error))failure;
+
 /// device/updateconsent sent once with the current status. `sent` is NO when there is no device id yet.
 - (void) sendTrackingStatusWithCompletion:(void (^ _Nullable)(BOOL sent, NSURLResponse * _Nullable response, NSDictionary * _Nullable json, NSError * _Nullable error))completion;
 
